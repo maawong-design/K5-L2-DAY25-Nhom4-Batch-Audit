@@ -29,7 +29,6 @@ lo1,s01f29,p24,Car,E3,rule_size
 lo1,s01f29,p25,Car,E7,rule_center
 lo1,s01f29,p25,Car,E2,rule_base
 lo1,s01f29,p25,Car,E3,rule_size
-lo1,s01f29,p26,Cyclist,E1,rule_heading
 lo1,s01f29,p26,Cyclist,E7,rule_center
 lo1,s01f29,p26,Cyclist,E3,rule_size
 lo1,s01f29,p27,Car,E7,rule_center
@@ -54,7 +53,6 @@ lo1,s01f59,p2,Pedestrian,E2,rule_base
 lo1,s01f59,p3,Cyclist,E7,rule_center
 lo1,s01f59,p3,Cyclist,E2,rule_base
 lo1,s01f59,p4,Cyclist,E2,rule_base
-lo1,s01f59,p6,Cyclist,E1,rule_heading
 lo1,s01f59,p6,Cyclist,E7,rule_center
 lo1,s01f59,p7,Car,E7,rule_center
 lo1,s01f59,p7,Car,E2,rule_base
@@ -79,7 +77,6 @@ lo1,s01f59,p19,Car,E7,rule_center
 lo1,s01f59,p20,Cyclist,E7,rule_center
 lo1,s01f59,p20,Cyclist,E2,rule_base
 lo1,s01f59,p21,Car,E7,rule_center
-lo1,s01f59,p22,Cyclist,E1,rule_heading
 lo1,s01f59,p22,Cyclist,E7,rule_center
 lo1,s01f59,p23,Car,E7,rule_center
 lo1,s01f59,p23,Car,E3,rule_size
@@ -111,7 +108,6 @@ lo1,s01f59,p36,Cyclist,E6,rule_points
 lo1,s01f59,p37,Cyclist,E2,rule_base
 lo1,s01f59,p38,Car,E2,rule_base
 lo1,s01f59,p38,Car,E6,rule_points
-lo1,s01f59,p39,Cyclist,E1,rule_heading
 lo1,s01f59,p39,Cyclist,E7,rule_center
 lo1,s01f59,p39,Cyclist,E2,rule_base
 lo1,s01f59,p40,Car,E2,rule_base
@@ -164,7 +160,6 @@ lo1,s03f21,p29,Car,E7,rule_center
 lo1,s03f21,p30,Pedestrian,E7,rule_center
 lo1,s03f49,p1,Car,E7,rule_center
 lo1,s03f49,p2,Car,E7,rule_center
-lo1,s03f49,p3,Cyclist,E1,rule_heading
 lo1,s03f49,p3,Cyclist,E7,rule_center
 lo1,s03f49,p3,Cyclist,E2,rule_base
 lo1,s03f49,p4,Cyclist,E6,rule_points
@@ -178,7 +173,6 @@ lo1,s03f49,p8,Cyclist,E3,rule_size
 lo1,s03f49,p9,Car,E7,rule_center
 lo1,s03f49,p10,Car,E3,rule_size
 lo1,s03f49,p10,Car,E6,rule_points
-lo1,s03f49,p11,Cyclist,E1,rule_heading
 lo1,s03f49,p11,Cyclist,E6,rule_points
 lo1,s03f49,p12,Pedestrian,E2,rule_base
 lo1,s03f49,p13,Car,E7,rule_center
@@ -241,7 +235,6 @@ lo1,s03f49,p44,Car,E3,rule_size
 lo1,s04f15,p1,Car,E7,rule_center
 lo1,s04f15,p2,Car,E7,rule_center
 lo1,s04f15,p2,Car,E2,rule_base
-lo1,s04f15,p3,Cyclist,E1,rule_heading
 lo1,s04f15,p3,Cyclist,E7,rule_center
 lo1,s04f15,p4,Car,E7,rule_center
 lo1,s04f15,p4,Car,E2,rule_base
@@ -297,7 +290,6 @@ lo1,s05f39,p6,Car,E3,rule_size
 lo1,s05f39,p7,Car,E7,rule_center
 lo1,s05f39,p7,Car,E3,rule_size
 lo1,s05f39,p8,Car,E7,rule_center
-lo1,s05f39,p9,Cyclist,E1,rule_heading
 lo1,s05f39,p9,Cyclist,E2,rule_base
 lo1,s05f39,p9,Cyclist,E6,rule_points
 lo1,s05f39,p10,Car,E7,rule_center
@@ -334,7 +326,6 @@ lo1,s05f39,p25,Car,E3,rule_size
 lo1,s05f39,p26,Car,E7,rule_center
 lo1,s05f39,p26,Car,E2,rule_base
 lo1,s05f39,p26,Car,E3,rule_size
-lo1,s05f39,p27,Cyclist,E1,rule_heading
 lo1,s05f39,p27,Cyclist,E7,rule_center
 lo1,s05f39,p28,Car,E7,rule_center
 lo1,s05f39,p29,Car,E7,rule_center
@@ -509,7 +500,6 @@ lo3,s01f33,p4,Car,E3,rule_size
 lo3,s01f33,p5,Car,E7,rule_center
 lo3,s01f33,p5,Car,E2,rule_base
 lo3,s01f33,p5,Car,E3,rule_size
-lo3,s01f33,p6,Cyclist,E1,rule_heading
 lo3,s01f33,p7,Car,E7,rule_center
 lo3,s01f33,p7,Car,E3,rule_size
 lo3,s01f33,p8,Car,E7,rule_center
@@ -535,7 +525,6 @@ lo3,s01f33,p21,Car,E7,rule_center
 lo3,s01f33,p21,Car,E2,rule_base
 lo3,s01f33,p21,Car,E3,rule_size
 lo3,s01f33,p22,Car,E7,rule_center
-lo3,s01f33,p23,Cyclist,E1,rule_heading
 lo3,s01f33,p24,Car,E7,rule_center
 lo3,s01f33,p25,Car,E7,rule_center
 lo3,s01f33,p25,Car,E2,rule_base
@@ -572,7 +561,6 @@ lo3,s03f14,p15,Car,E7,rule_center
 lo3,s03f14,p15,Car,E3,rule_size
 lo3,s03f14,p16,Car,E7,rule_center
 lo3,s03f14,p16,Car,E3,rule_size
-lo3,s03f14,p17,Cyclist,E1,rule_heading
 lo3,s03f14,p18,Car,E7,rule_center
 lo3,s03f14,p19,Car,E7,rule_center
 lo3,s03f14,p19,Car,E2,rule_base
@@ -585,9 +573,7 @@ lo3,s03f14,p22,Car,E3,rule_size
 lo3,s03f14,p23,Car,E7,rule_center
 lo3,s03f14,p24,Car,E7,rule_center
 lo3,s03f14,p24,Car,E3,rule_size
-lo3,s03f14,p25,Cyclist,E1,rule_heading
 lo3,s03f45,p1,Car,E7,rule_center
-lo3,s03f45,p3,Cyclist,E1,rule_heading
 lo3,s03f45,p3,Cyclist,E7,rule_center
 lo3,s03f45,p3,Cyclist,E2,rule_base
 lo3,s03f45,p4,Cyclist,E2,rule_base
@@ -626,7 +612,6 @@ lo3,s03f45,p26,Car,E7,rule_center
 lo3,s03f45,p27,Car,E7,rule_center
 lo3,s03f45,p28,Car,E7,rule_center
 lo3,s03f45,p28,Car,E3,rule_size
-lo3,s03f45,p29,Cyclist,E1,rule_heading
 lo3,s03f45,p31,Car,E7,rule_center
 lo3,s03f45,p32,Car,E7,rule_center
 lo3,s03f45,p32,Car,E2,rule_base
@@ -739,7 +724,6 @@ lo3,s05f24,p23,Car,E7,rule_center
 lo3,s05f24,p23,Car,E3,rule_size
 lo3,s05f24,p24,Car,E7,rule_center
 lo3,s05f24,p24,Car,E2,rule_base
-lo3,s05f24,p26,Cyclist,E1,rule_heading
 lo3,s05f24,p27,Car,E7,rule_center
 lo3,s05f24,p27,Car,E2,rule_base
 lo3,s05f24,p28,Car,E7,rule_center
@@ -877,7 +861,6 @@ lo4,s03f52,p4,Car,E2,rule_base
 lo4,s03f52,p4,Car,E3,rule_size
 lo4,s03f52,p5,Car,E7,rule_center
 lo4,s03f52,p5,Car,E3,rule_size
-lo4,s03f52,p6,Cyclist,E1,rule_heading
 lo4,s03f52,p6,Cyclist,E2,rule_base
 lo4,s03f52,p8,Cyclist,E2,rule_base
 lo4,s03f52,p9,Car,E7,rule_center
@@ -894,7 +877,6 @@ lo4,s03f52,p14,Car,E2,rule_base
 lo4,s03f52,p14,Car,E3,rule_size
 lo4,s03f52,p15,Car,E7,rule_center
 lo4,s03f52,p15,Car,E3,rule_size
-lo4,s03f52,p16,Cyclist,E1,rule_heading
 lo4,s03f52,p17,Cyclist,E2,rule_base
 lo4,s03f52,p18,Pedestrian,E2,rule_base
 lo4,s03f52,p19,Car,E7,rule_center
@@ -932,7 +914,6 @@ lo4,s03f52,p34,Cyclist,E2,rule_base
 lo4,s03f52,p35,Pedestrian,E7,rule_center
 lo4,s03f52,p35,Pedestrian,E2,rule_base
 lo4,s03f52,p35,Pedestrian,E3,rule_size
-lo4,s03f52,p36,Cyclist,E1,rule_heading
 lo4,s03f52,p36,Cyclist,E3,rule_size
 lo4,s03f52,p37,Car,E7,rule_center
 lo4,s03f52,p37,Car,E3,rule_size
@@ -1107,7 +1088,6 @@ lo5,s01f18,p16,Car,E3,rule_size
 lo5,s01f18,p18,Car,E7,rule_center
 lo5,s01f18,p18,Car,E2,rule_base
 lo5,s01f18,p18,Car,E3,rule_size
-lo5,s01f18,p19,Cyclist,E1,rule_heading
 lo5,s01f18,p19,Cyclist,E2,rule_base
 lo5,s01f18,p20,Car,E7,rule_center
 lo5,s01f18,p21,Pedestrian,E2,rule_base
@@ -1300,7 +1280,6 @@ lo5,s05f19,p18,Car,E7,rule_center
 lo5,s05f19,p20,Car,E7,rule_center
 lo5,s05f19,p20,Car,E2,rule_base
 lo5,s05f19,p21,Car,E7,rule_center
-lo5,s05f19,p23,Cyclist,E1,rule_heading
 lo5,s05f19,p24,Car,E7,rule_center
 lo5,s05f19,p24,Car,E3,rule_size
 lo5,s05f19,p25,Car,E7,rule_center
@@ -1312,7 +1291,6 @@ lo5,s05f19,p27,Cyclist,E2,rule_base
 lo5,s05f19,p28,Car,E7,rule_center
 lo5,s05f19,p28,Car,E2,rule_base
 lo5,s05f19,p29,Car,E7,rule_center
-lo5,s05f19,p30,Cyclist,E1,rule_heading
 lo5,s05f19,p31,Pedestrian,E2,rule_base
 lo5,s05f19,p31,Pedestrian,E3,rule_size
 lo5,s05f19,p32,Car,E7,rule_center
@@ -1357,13 +1335,11 @@ lo6,s01f43,p18,Car,E3,rule_size
 lo6,s01f43,p19,Car,E7,rule_center
 lo6,s01f43,p19,Car,E2,rule_base
 lo6,s01f43,p19,Car,E3,rule_size
-lo6,s01f43,p20,Cyclist,E1,rule_heading
 lo6,s01f43,p20,Cyclist,E7,rule_center
 lo6,s01f43,p20,Cyclist,E2,rule_base
 lo6,s01f43,p21,Car,E7,rule_center
 lo6,s01f43,p21,Car,E2,rule_base
 lo6,s01f43,p21,Car,E3,rule_size
-lo6,s01f43,p22,Cyclist,E1,rule_heading
 lo6,s01f43,p22,Cyclist,E7,rule_center
 lo6,s01f43,p22,Cyclist,E2,rule_base
 lo6,s01f43,p23,Cyclist,E7,rule_center
@@ -1381,7 +1357,6 @@ lo6,s01f43,p30,Car,E7,rule_center
 lo6,s01f43,p30,Car,E2,rule_base
 lo6,s01f43,p30,Car,E3,rule_size
 lo6,s01f43,p31,Cyclist,E7,rule_center
-lo6,s01f43,p32,Cyclist,E1,rule_heading
 lo6,s01f43,p33,Car,E7,rule_center
 lo6,s01f43,p33,Car,E2,rule_base
 lo6,s01f43,p33,Car,E3,rule_size
@@ -1391,7 +1366,6 @@ lo6,s01f43,p34,Car,E3,rule_size
 lo6,s01f43,p36,Cyclist,E7,rule_center
 lo6,s01f43,p36,Cyclist,E2,rule_base
 lo6,s01f56,p1,Cyclist,E7,rule_center
-lo6,s01f56,p2,Cyclist,E1,rule_heading
 lo6,s01f56,p2,Cyclist,E2,rule_base
 lo6,s01f56,p3,Car,E7,rule_center
 lo6,s01f56,p3,Car,E2,rule_base
@@ -1400,12 +1374,10 @@ lo6,s01f56,p4,Cyclist,E7,rule_center
 lo6,s01f56,p4,Cyclist,E2,rule_base
 lo6,s01f56,p5,Car,E7,rule_center
 lo6,s01f56,p5,Car,E2,rule_base
-lo6,s01f56,p6,Cyclist,E1,rule_heading
 lo6,s01f56,p6,Cyclist,E2,rule_base
 lo6,s01f56,p7,Car,E7,rule_center
 lo6,s01f56,p7,Car,E2,rule_base
 lo6,s01f56,p7,Car,E3,rule_size
-lo6,s01f56,p8,Cyclist,E1,rule_heading
 lo6,s01f56,p9,Cyclist,E7,rule_center
 lo6,s01f56,p9,Cyclist,E2,rule_base
 lo6,s01f56,p10,Cyclist,E7,rule_center
@@ -1436,7 +1408,6 @@ lo6,s01f56,p24,Cyclist,E2,rule_base
 lo6,s01f56,p26,Car,E7,rule_center
 lo6,s01f56,p28,Car,E2,rule_base
 lo6,s01f56,p28,Car,E3,rule_size
-lo6,s01f56,p29,Cyclist,E1,rule_heading
 lo6,s01f56,p29,Cyclist,E7,rule_center
 lo6,s01f56,p29,Cyclist,E2,rule_base
 lo6,s01f56,p30,Car,E7,rule_center
@@ -1468,11 +1439,9 @@ lo6,s02f34,p5,Pedestrian,E2,rule_base
 lo6,s02f34,p6,Car,E7,rule_center
 lo6,s02f34,p7,Car,E7,rule_center
 lo6,s02f34,p7,Car,E2,rule_base
-lo6,s02f34,p8,Cyclist,E1,rule_heading
 lo6,s02f34,p8,Cyclist,E2,rule_base
 lo6,s02f34,p9,Car,E7,rule_center
 lo6,s02f34,p9,Car,E2,rule_base
-lo6,s02f34,p10,Cyclist,E1,rule_heading
 lo6,s02f34,p10,Cyclist,E7,rule_center
 lo6,s02f34,p11,Car,E7,rule_center
 lo6,s02f34,p11,Car,E2,rule_base
@@ -1676,7 +1645,6 @@ lo6,s05f41,p18,Car,E2,rule_base
 lo6,s05f41,p19,Car,E7,rule_center
 lo6,s05f41,p20,Cyclist,E7,rule_center
 lo6,s05f41,p21,Car,E7,rule_center
-lo6,s05f41,p22,Cyclist,E1,rule_heading
 lo6,s05f41,p22,Cyclist,E2,rule_base
 lo6,s05f41,p23,Car,E2,rule_base
 lo6,s05f41,p23,Car,E3,rule_size

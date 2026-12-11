@@ -77,11 +77,6 @@
           "sparse_boxes": 4,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 9,
-              "eligible": 35,
-              "rate": 0.2571428571428571
-            },
             "E2": {
               "count": 35,
               "eligible": 67,
@@ -102,6 +97,7 @@
               "eligible": 65,
               "rate": 0.7538461538461538
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -136,11 +132,6 @@
           "sparse_boxes": 12,
           "empty_boxes": 6,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 50,
               "eligible": 131,
@@ -161,6 +152,7 @@
               "eligible": 129,
               "rate": 0.9457364341085271
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -195,11 +187,6 @@
           "sparse_boxes": 2,
           "empty_boxes": 1,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 5,
               "eligible": 9,
@@ -220,6 +207,7 @@
               "eligible": 7,
               "rate": 0.8571428571428571
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -410,11 +398,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 7,
               "eligible": 55,
@@ -435,6 +418,7 @@
               "eligible": 61,
               "rate": 1.0
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -469,11 +453,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 3,
-              "rate": 0.0
-            },
             "E2": {
               "count": 5,
               "eligible": 28,
@@ -494,6 +473,7 @@
               "eligible": 30,
               "rate": 0.3
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -528,11 +508,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 1,
               "eligible": 6,
@@ -553,6 +528,7 @@
               "eligible": 8,
               "rate": 1.0
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -587,11 +563,6 @@
           "sparse_boxes": 1,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 2,
               "eligible": 13,
@@ -612,6 +583,7 @@
               "eligible": 12,
               "rate": 0.0
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -646,11 +618,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 0,
               "eligible": 2,
@@ -671,6 +638,7 @@
               "eligible": 2,
               "rate": 1.0
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -737,11 +705,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 2,
               "eligible": 7,
@@ -762,6 +725,7 @@
               "eligible": 7,
               "rate": 0.14285714285714285
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -796,11 +760,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 7,
-              "eligible": 17,
-              "rate": 0.4117647058823529
-            },
             "E2": {
               "count": 15,
               "eligible": 37,
@@ -821,6 +780,7 @@
               "eligible": 38,
               "rate": 0.07894736842105263
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -855,11 +815,6 @@
           "sparse_boxes": 4,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 30,
               "eligible": 130,
@@ -880,6 +835,7 @@
               "eligible": 134,
               "rate": 0.9701492537313433
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1004,11 +960,6 @@
           "sparse_boxes": 9,
           "empty_boxes": 4,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 36,
               "eligible": 128,
@@ -1029,6 +980,7 @@
               "eligible": 126,
               "rate": 0.9523809523809523
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1063,11 +1015,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 3,
-              "eligible": 15,
-              "rate": 0.2
-            },
             "E2": {
               "count": 14,
               "eligible": 30,
@@ -1088,6 +1035,7 @@
               "eligible": 30,
               "rate": 0.16666666666666666
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1122,11 +1070,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 2,
               "eligible": 5,
@@ -1147,6 +1090,7 @@
               "eligible": 5,
               "rate": 0.4
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1351,11 +1295,6 @@
           "sparse_boxes": 10,
           "empty_boxes": 2,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 36,
               "eligible": 114,
@@ -1376,6 +1315,7 @@
               "eligible": 113,
               "rate": 0.9823008849557522
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1410,11 +1350,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 3,
-              "eligible": 23,
-              "rate": 0.13043478260869565
-            },
             "E2": {
               "count": 18,
               "eligible": 49,
@@ -1435,6 +1370,7 @@
               "eligible": 49,
               "rate": 0.08163265306122448
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1469,11 +1405,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 7,
               "eligible": 10,
@@ -1494,6 +1425,7 @@
               "eligible": 10,
               "rate": 0.1
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1657,11 +1589,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 4,
               "eligible": 5,
@@ -1682,6 +1609,7 @@
               "eligible": 5,
               "rate": 0.4
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1716,11 +1644,6 @@
           "sparse_boxes": 8,
           "empty_boxes": 1,
           "box_flags": {
-            "E1": {
-              "count": 0,
-              "eligible": 0,
-              "rate": null
-            },
             "E2": {
               "count": 91,
               "eligible": 117,
@@ -1741,6 +1664,7 @@
               "eligible": 120,
               "rate": 0.9416666666666667
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null
@@ -1775,11 +1699,6 @@
           "sparse_boxes": 0,
           "empty_boxes": 0,
           "box_flags": {
-            "E1": {
-              "count": 10,
-              "eligible": 27,
-              "rate": 0.37037037037037035
-            },
             "E2": {
               "count": 40,
               "eligible": 56,
@@ -1800,6 +1719,7 @@
               "eligible": 59,
               "rate": 0.6101694915254238
             },
+            "E1": null,
             "E4": null,
             "E5": null,
             "E8": null

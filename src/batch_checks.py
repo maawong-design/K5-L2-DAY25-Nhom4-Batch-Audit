@@ -111,10 +111,6 @@ def measure_box(box, ctx):
     box["yaw_gap"] = heading_gap(box, ctx) if box["label"] == "Cyclist" else None
 
 
-def rule_heading(box, ctx):
-    return ["E1"] if box["yaw_gap"] is not None and box["yaw_gap"] > 135 else []
-
-
 def rule_center(box, ctx):
     return ["E7"] if box["center_distance"] is not None and box["center_distance"] > 0.30 else []
 
@@ -224,7 +220,7 @@ def class_stats(group, cls):
     offsets = [b for b in group if b["center_distance"] is not None]
     inside = sum(all(low <= b[k] <= high for k, (low, high) in zip("lwh", SIZES[cls])) for b in group)
     counts = Counter(code for b in group for code in b["codes"])
-    eligible = {"E1": len(paired), "E2": len(ground), "E3": len(group), "E6": len(group), "E7": len(offsets)}
+    eligible = {"E2": len(ground), "E3": len(group), "E6": len(group), "E7": len(offsets)}
     return {**sample_info(group), "median_base": med([base(b) for b in group]),
             "ground_sample": sample_info(ground), "median_ground_gap": med([b["ground_gap"] for b in ground]),
             "median_abs_ground_gap": med([abs(b["ground_gap"]) for b in ground]),
@@ -232,7 +228,7 @@ def class_stats(group, cls):
             "yaw_sample": sample_info(paired), "offset_sample": sample_info(offsets), "median_center_distance": med([b["center_distance"] for b in offsets]),
             "sparse_boxes": len(group) - len(offsets), "empty_boxes": sum(b["point_count"] == 0 for b in group),
             "box_flags": {code: {"count": counts[code], "eligible": n, "rate": counts[code] / n if n else None}
-                          for code, n in eligible.items()} | dict.fromkeys(("E4", "E5", "E8"))}
+                          for code, n in eligible.items()} | dict.fromkeys(("E1", "E4", "E5", "E8"))}
 
 
 def read_lot(path):
