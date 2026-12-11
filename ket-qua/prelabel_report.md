@@ -15,6 +15,8 @@ Vẽ từ đầu 44 box tốn 44 đơn vị. Công sửa theo phép đo lịch s
 
 Danh sách 24 frame seed `04` trên repo nhóm là danh sách timestamp. Đã ánh xạ đủ 24 timestamp sang mã frame của Data-VF. Không có frame nào trùng tập frame có trong manifest làm bài Day 24 của nhóm; `s01f44` (timestamp `1616442625800`) cũng nằm ngoài mẫu. Kết quả ở trên giữ vai trò đối chiếu lịch sử cho frame L3 của nhóm và cần đợi Coach xác nhận frame cùng CSV v1. [Mẫu frame của nhóm](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/blob/3eea90b/ket-qua/day24_frame_sample.csv)
 
+CVAT local đã có job T1 dự thảo `D25-04-T1-s01f44-P3-du-thao` với 1 frame, 7 ảnh camera và 43 cuboid PointPillars. Đã kiểm đủ `pp_id` từ 0 đến 42, kể cả ID 0. Sau khi Coach/P1 xác nhận frame, dùng `pp_id` 0–9 để rà mười box đầu và xuất snapshot job T1. Dùng chính snapshot đó và CSV v1 cùng frame để tính hai phép đối chiếu còn thiếu.
+
 Chạy checker Day 24 `ket-qua/checks.py` trên 43 box gốc trả về 16 cờ. Checker bắt E3 cho `s01f44:p24` (ID 101 trong snapshot, chiều dài 1,14 → 0,90 m). Checker duyệt box sẵn có và bỏ sót vật Cyclist ở 9,3 m được bổ sung thành ID 251 trong vòng 1. Dữ kiện sửa đến từ bàn giao Day 24.
 
 ## Ba box có căn cứ giữ trong snapshot
