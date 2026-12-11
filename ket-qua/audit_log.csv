@@ -15,3 +15,7 @@ lo6,s01f43,p19,Car,report,P3,N,E2,,box,N,Cờ starter pp_id=996; đáy cao 0.557
 lo6,s02f34,p29,Car,report,P3,N,E2,,box,N,Cờ starter pp_id=602; đáy cao 0.799 m so với nền cục bộ
 lo4,s05f09,p19,Car,verify,P3,N,,,box,N,"Đối chiếu API CVAT và đo LiDAR, pp_id=278, shape 599 → 952. Ở 18.5 m, điểm 207 → 613 và kích thước vào Bảng 4.3. Ứng viên kiểm độc lập trên camera."
 lo4,s02f06,p6,Car,verify,P3,N,,,box,N,"Đối chiếu API CVAT và đo LiDAR, pp_id=93, shape 440 → 793. Ở 32.0 m, điểm 63 → 199 và kích thước vào Bảng 4.3. Ứng viên kiểm độc lập trên camera."
+lo1,s03f49,p18,Cyclist,verify,P3,N,E2,,box,N,Cờ trên bản gốc P2 14e3e82; pp_id=986; đáy cao 0.650 m. Chờ bản P2 xác nhận để làm vòng 3.
+lo1,s03f21,p19,Cyclist,verify,P3,N,E2,,box,N,Cờ trên bản gốc P2 14e3e82; pp_id=309; đáy cao 1.673 m. Chờ bản P2 xác nhận để làm vòng 3.
+lo2,s01f44,p27,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 5 điểm ở 38.0 m. Dùng frame và vị trí box trên bản gốc, chờ bản P2 xác nhận để làm vòng 3."
+lo2,s05f28,p16,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 8 điểm ở 39.6 m. Dùng frame và vị trí box trên bản gốc, chờ bản P2 xác nhận để làm vòng 3."

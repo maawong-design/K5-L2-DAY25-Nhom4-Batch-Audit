@@ -13,6 +13,8 @@ Chạy lại PointPillars Day 14 trên frame `s01f44` của đoạn L3 với tr�
 
 Vẽ từ đầu 44 box tốn 44 đơn vị. Công sửa theo phép đo lịch sử là 1,5 đơn vị, tiết kiệm 96,6% ở frame này. Vế sau của phép so dùng snapshot CVAT vòng 1 có sẵn. Mười box đầu giữ nguyên hình học qua snapshot chỉ cho biết các box tương ứng đã được giữ ở vòng 1. Gói `Data-VF.zip` có LiDAR, ảnh và calib, còn hai so sánh chính thức chờ CSV v1 và job T1; bản xuất Day 24 có cột `provenance=mo_phong_lidar` trên nhánh khác không được lấy làm v1.
 
+Danh sách 24 frame seed `04` trên repo nhóm là danh sách timestamp. Mục BIN của `s01f44` có timestamp `1616442625800`, nằm ngoài danh sách đó. Kết quả ở trên giữ vai trò đối chiếu lịch sử cho frame L3 của nhóm và cần đợi Coach xác nhận frame cùng CSV v1. [Mẫu frame của nhóm](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/blob/3eea90b/ket-qua/day24_frame_sample.csv)
+
 Chạy checker Day 24 `ket-qua/checks.py` trên 43 box gốc trả về 16 cờ. Checker bắt E3 cho `s01f44:p24` (ID 101 trong snapshot, chiều dài 1,14 → 0,90 m). Checker duyệt box sẵn có và bỏ sót vật Cyclist ở 9,3 m được bổ sung thành ID 251 trong vòng 1. Dữ kiện sửa đến từ bàn giao Day 24.
 
 ## Ba box có căn cứ giữ trong snapshot
