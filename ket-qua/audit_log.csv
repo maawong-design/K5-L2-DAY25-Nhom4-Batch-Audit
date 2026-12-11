@@ -21,3 +21,5 @@ lo2,s01f44,p27,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 5 �
 lo2,s05f28,p16,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 8 điểm ở 39.6 m. Dùng frame và vị trí box trên bản gốc, chờ bản P2 xác nhận để làm vòng 3."
 lo1,s03f49,p18,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
 lo1,s03f21,p19,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
+lo2,s01f44,p27,Car,verify,P2,Y,E7,kiem_tra,box,N,"P2 kiểm tra: là xe thật, box hơi lệch; chưa ghi nhận sửa trên CVAT."
+lo2,s05f28,p16,Car,verify,P2,Y,E6,kiem_tra,box,N,"P2 kiểm tra: rất ít điểm LiDAR và không thấy trên ảnh 2D; chưa đủ bằng chứng kết luận box ma, chưa xóa. Cần người giữ task kiểm tra thêm góc/khung lân cận."
