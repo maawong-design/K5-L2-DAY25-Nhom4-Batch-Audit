@@ -23,3 +23,7 @@ lo1,s03f49,p18,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm 
 lo1,s03f21,p19,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
 lo2,s01f44,p27,Car,verify,P2,Y,E7,kiem_tra,box,Y,"P2 xác nhận là xe thật và đã chỉnh box hơi lệch trên CVAT; chưa có số đo trước/sau trong log."
 lo2,s05f28,p16,Car,verify,P2,Y,E6,kiem_tra,box,Y,"P2 xác nhận rất ít điểm LiDAR, không thấy trên ảnh 2D và đã xóa box trên CVAT."
+lo6,s04f47,p14,Car,confirm,P4,Y,E6,chinh,box,Y,"P4 mở xem trên CVAT task 11 (D25-04-lo6), xác nhận là box ảo, không phải vật thật; đã xóa trên CVAT. pp_id=818, ứng viên L-Z Car, tâm z=1.91 m, cách 36.1 m. Box này không dùng làm bằng chứng cho L-Z cả lô."
+lo6,s03f57,p7,Car,confirm,P4,Y,E6,chinh,box,Y,"P4 mở xem trên CVAT task 11 (D25-04-lo6), xác nhận là box ảo, không phải vật thật; đã xóa trên CVAT. pp_id=784, ứng viên L-Z Car, tâm z=1.41 m, cách 37.9 m. Box này không dùng làm bằng chứng cho L-Z cả lô."
+lo6,s01f56,p6,Cyclist,confirm,P4,Y,E6,chinh,box,Y,"P4 mở xem trên CVAT task 11 (D25-04-lo6), xác nhận là box ảo, không phải vật thật; đã xóa trên CVAT. pp_id=918, ứng viên L-YAW (lệch 179.5° so với Car gần), cách 14.3 m. Box ảo nên không tính là ca xác nhận E1."
+lo6,s02f34,p10,Cyclist,confirm,P4,Y,E6,chinh,box,Y,"P4 mở xem trên CVAT task 11 (D25-04-lo6), xác nhận là box ảo, không phải vật thật; đã xóa trên CVAT. pp_id=468, ứng viên L-YAW (lệch 177.7°), cách 25.2 m. Box ảo nên không tính là ca xác nhận E1."
