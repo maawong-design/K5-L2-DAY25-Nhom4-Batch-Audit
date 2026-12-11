@@ -1,8 +1,8 @@
 # Pre-label có tiết kiệm công không · Nhóm 4
 
-## T1 · Đối chiếu lịch sử Day 24
+## T1 · Chạy PointPillars và đối chiếu Day 24
 
-Frame `s01f44` của đoạn L3. Đầu vào là `local/pre_L3.csv` từ PointPillars và snapshot CVAT sau vòng 1 `ket-qua/snapshots/r1_L3_T.csv` của Day 24. Snapshot có trong commit `1243e16`. Chạy `scripts/prelabel.py cost ... --frame s01f44` của Day 25 với bán kính 50 m và ngưỡng ghép BEV IoU 0,5.
+Chạy lại PointPillars Day 14 trên frame `s01f44` của đoạn L3 với trọng số `epoch_160.pth` và cấu hình lưu từ Day 24. BIN trong WSL khớp kích thước 1.059.072 byte và CRC32 `64083013` của mục tương ứng trong `Data-VF.zip`. Kết quả gồm 43 box (21 Car, 21 Cyclist, 1 Pedestrian). Lệnh `cost` ghép đủ 43/43 box với pre-label lịch sử, 0 sửa theo ngưỡng của lab. Để đo công sửa, dùng snapshot CVAT Day 24 sau vòng 1 `ket-qua/snapshots/r1_L3_T.csv` ở commit `1243e16`, với bán kính 50 m và ngưỡng ghép BEV IoU 0,5.
 
 | So sánh | Giữ | Sửa | Xóa | Thêm | Công sửa |
 |---|---:|---:|---:|---:|---:|
@@ -11,7 +11,7 @@ Frame `s01f44` của đoạn L3. Đầu vào là `local/pre_L3.csv` từ PointPi
 | Pre-label → Day 24 v1 do Coach chỉ định | | | | | Chờ CSV v1 |
 | Bản sửa T1 → Day 24 v1 do Coach chỉ định | | | | | Chờ job T1 và CSV v1 |
 
-Vẽ từ đầu 44 box tốn 44 đơn vị. Công sửa theo phép đo lịch sử là 1,5 đơn vị, tiết kiệm 96,6% ở frame này. Lượt hiện tại dùng snapshot có sẵn. Mười box đầu giữ nguyên hình học qua snapshot chỉ cho biết các box tương ứng đã được giữ ở vòng 1. Các so sánh chính thức với v1 còn thiếu dữ liệu; bản xuất Day 24 có cột `provenance=mo_phong_lidar` trên nhánh khác không được lấy làm v1.
+Vẽ từ đầu 44 box tốn 44 đơn vị. Công sửa theo phép đo lịch sử là 1,5 đơn vị, tiết kiệm 96,6% ở frame này. Vế sau của phép so dùng snapshot CVAT vòng 1 có sẵn. Mười box đầu giữ nguyên hình học qua snapshot chỉ cho biết các box tương ứng đã được giữ ở vòng 1. Gói `Data-VF.zip` có LiDAR, ảnh và calib, còn hai so sánh chính thức chờ CSV v1 và job T1; bản xuất Day 24 có cột `provenance=mo_phong_lidar` trên nhánh khác không được lấy làm v1.
 
 Chạy checker Day 24 `ket-qua/checks.py` trên 43 box gốc trả về 16 cờ. Checker bắt E3 cho `s01f44:p24` (ID 101 trong snapshot, chiều dài 1,14 → 0,90 m). Checker duyệt box sẵn có và bỏ sót vật Cyclist ở 9,3 m được bổ sung thành ID 251 trong vòng 1. Dữ kiện sửa đến từ bàn giao Day 24.
 

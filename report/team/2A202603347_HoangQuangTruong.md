@@ -4,7 +4,7 @@ Nhóm 4 · Day 25
 
 | Phần | Kết luận | Dấu hiệu | Cần đối chiếu |
 |---|---|---|---|
-| T1 · mốc Day 24 | Đo lại từ `s01f44`: 42 giữ, 1 sửa, 0 xóa, 1 thêm. | Công 1,5 so với 44 nếu vẽ mới. | CSV v1 Coach chỉ định và job T1 để chạy hai so sánh còn thiếu. |
+| T1 · mốc Day 24 | Chạy lại PointPillars trên `s01f44` và so với snapshot vòng 1: 42 giữ, 1 sửa, 0 xóa, 1 thêm. | Công 1,5 so với 44 nếu vẽ mới. | CSV v1 Coach chỉ định và job T1 để chạy hai so sánh còn thiếu. |
 | T4 vòng 1 · lo5 | Ưu tiên Pedestrian. | 7/10 cờ E2, trung vị chênh đáy +0,494 m. | Xem chân vật và mặt đường/vỉa trên `s02f33:p18`, `s05f19:p31`. |
 | T4 vòng 2 · lo3 | Chưa áp xoay 180° cho Cyclist. | Tín hiệu yaw >135° giảm 7/17 xuống 3/17 sau thử. Car gần nhất có thể chạy hướng khác. | Đối chiếu đầu–đuôi ở `s01f33:p23`, `s03f14:p25` và `s03f45:p3`. |
 | T4 vòng 2 · lo4 | Thử tăng kích thước Car 15%, giữ đáy; chờ duyệt. | E3 48 → 1, E2 36 → 39. | Kiểm hai box ngoài nhóm xác nhận và kiểm lại `s05f09:p1`. |
