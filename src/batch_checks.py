@@ -11,11 +11,11 @@ Two kinds of rules, found by name:
   batch_rule_*(lot, ctx)  -> {"flag": bool, "type": "L-…", "evidence": {...}} for a whole lot
 `lot` is the list of every box in the lot (all frames). `ctx` gives ctx.points_in(box),
 ctx.ground_z(box) and ctx.neighbors(box, r), each read from the frame the box belongs to.
-The starter ships three box rules from Day 24 and ONE lot rule (median box base per class).
-The other lot rules, and the thresholds, are the group's work: write them from audit_plan.md.
+Screening rules follow audit_plan.md. Flags select boxes to inspect; they are not verdicts.
 """
 
 import argparse
+from collections import Counter, defaultdict
 import csv
 import json
 import math
@@ -91,40 +91,148 @@ def base(box):
 
 # ---- Box rules (Day 24). Each returns a list of E codes. ----
 
-def rule_base(box, ctx):
+def heading_gap(box, ctx):
+    cars = [other for other in ctx.neighbors(box, 8) if other["label"] == "Car"]
+    if not cars:
+        return None
+    car = min(cars, key=lambda b: math.hypot(b["x"] - box["x"], b["y"] - box["y"]))
+    return abs(math.degrees(math.remainder(box["yaw"] - car["yaw"], math.tau)))
+
+
+def measure_box(box, ctx):
+    points = ctx.points_in(box)
     ground = ctx.ground_z(box)
-    return ["E2"] if ground is not None and abs(base(box) - ground) > 0.3 else []
+    box["ground_gap"] = None if ground is None else base(box) - ground
+    box["point_count"] = len(points)
+    box["center_distance"] = None
+    if len(points) >= 5:
+        centroid = points[:, :3].mean(axis=0, dtype=np.float64)
+        box["center_distance"] = math.dist(centroid, (box["x"], box["y"], box["z"]))
+    box["yaw_gap"] = heading_gap(box, ctx) if box["label"] == "Cyclist" else None
+
+
+def rule_heading(box, ctx):
+    return ["E1"] if box["yaw_gap"] is not None and box["yaw_gap"] > 135 else []
+
+
+def rule_center(box, ctx):
+    return ["E7"] if box["center_distance"] is not None and box["center_distance"] > 0.30 else []
+
+def rule_base(box, ctx):
+    if "ground_gap" in box:
+        gap = box["ground_gap"]
+    else:
+        ground = ctx.ground_z(box)
+        gap = None if ground is None else base(box) - ground
+    return ["E2"] if gap is not None and abs(gap) > 0.3 else []
 
 
 def rule_size(box, ctx):
-    bounds = [(low * 0.85, high * 1.15) for low, high in SIZES[box["label"]]]
+    bounds = SIZES[box["label"]]
     return ["E3"] if any(not low <= box[k] <= high for k, (low, high) in zip("lwh", bounds)) else []
 
 
 def rule_points(box, ctx):
     # Few points are a reason to look for E6, but a real object far away or occluded also has few.
-    return ["E6"] if len(ctx.points_in(box)) < 5 else []
+    n = box["point_count"] if "point_count" in box else len(ctx.points_in(box))
+    return ["E6"] if n < 5 else []
 
 
 # ---- Lot rules. Each returns {"flag", "type", "evidence"}. ----
 
+def sample_info(boxes):
+    return {"n": len(boxes), "frames": len({b["frame"] for b in boxes})}
+
+
+def med(values):
+    return statistics.median(values) if values else None
+
+
+def examples(boxes, score):
+    """Return one high-scoring candidate per frame, without counting an opening."""
+    result, seen = [], set()
+    for box in sorted(boxes, key=score, reverse=True):
+        if box["frame"] not in seen:
+            result.append({"frame": box["frame"], "box_id": box["box_id"], "score": round(score(box), 4)})
+            seen.add(box["frame"])
+        if len(result) == 3:
+            break
+    return result
+
+
+def lot_result(kind, evidence):
+    return {"flag": bool(evidence), "type": kind if evidence else "L-NONE", "evidence": evidence}
+
+
 def batch_rule_base(lot, ctx):
-    """Example: median box base per class against REF_BASE. Threshold 0.25 m is a placeholder."""
-    evidence, flag = {}, False
-    for cls, ref in REF_BASE.items():
-        values = [base(b) for b in lot if b["label"] == cls]
-        if len(values) < 5:
+    evidence = {}
+    for cls, group in ctx.groups.items():
+        if len(group) < 5:
             continue
-        median = round(statistics.median(values), 3)
-        evidence[f"median_base_{cls.lower()}"] = median
-        evidence[f"n_{cls.lower()}"] = len(values)
-        if abs(median - ref) > 0.25:
-            flag = True
-            evidence[f"ref_{cls.lower()}"] = ref
-    return {"flag": flag, "type": "L-Z" if flag else "L-NONE", "evidence": evidence}
+        ref = REF_BASE[cls]
+        median = ctx.stats[cls]["median_base"]
+        delta = median - ref
+        if abs(delta) > 0.25:
+            evidence[f"median_base_{cls.lower()}"] = median
+            evidence[cls] = {"reference": ref, "delta": delta,
+                             "candidates": examples(group, lambda b: math.copysign(1, delta) * (base(b) - ref))}
+    return lot_result("L-Z", evidence)
 
 
-# Add batch_rule_* for the other lot-level types you planned (L-YAW, L-SIZE, L-XY, ...).
+def batch_rule_size(lot, ctx):
+    evidence = {}
+    for cls, group in ctx.groups.items():
+        if len(group) < 5:
+            continue
+        for edge, (low, high) in zip("lwh", SIZES[cls]):
+            median = ctx.stats[cls]["median_lwh"][edge]
+            if low <= median <= high:
+                continue
+            sign, bound = (-1, low) if median < low else (1, high)
+            outside = [b for b in group if sign * (b[edge] - bound) > 0]
+            evidence[f"{cls}:{edge}"] = {"median": median, "range": [low, high], "n_outside_side": len(outside),
+                                        "n": len(group), "candidates": examples(outside, lambda b: sign * (b[edge] - bound))}
+    return lot_result("L-SIZE", evidence)
+
+
+def batch_rule_yaw(lot, ctx):
+    paired = [b for b in ctx.groups["Cyclist"] if b["yaw_gap"] is not None]
+    evidence = {}
+    reverse = [b for b in paired if b["yaw_gap"] > 135]
+    if len(paired) >= 5 and reverse:
+        evidence = {"n_reverse": len(reverse), "n_paired": len(paired), "rate": len(reverse) / len(paired),
+                    "candidates": examples(reverse, lambda b: b["yaw_gap"])}
+    return lot_result("L-YAW", evidence)
+
+
+def batch_rule_xy(lot, ctx):
+    evidence = {}
+    for cls, group in ctx.groups.items():
+        usable = [b for b in group if b["center_distance"] is not None]
+        if len(usable) < 5:
+            continue
+        median = ctx.stats[cls]["median_center_distance"]
+        if median > 0.30:
+            evidence[cls] = {**sample_info(usable), "median_distance_3d": median,
+                             "candidates": examples(usable, lambda b: b["center_distance"])}
+    return lot_result("L-XY", evidence)
+
+
+def class_stats(group, cls):
+    ground = [b for b in group if b["ground_gap"] is not None]
+    paired = [b for b in group if b["yaw_gap"] is not None]
+    offsets = [b for b in group if b["center_distance"] is not None]
+    inside = sum(all(low <= b[k] <= high for k, (low, high) in zip("lwh", SIZES[cls])) for b in group)
+    counts = Counter(code for b in group for code in b["codes"])
+    eligible = {"E1": len(paired), "E2": len(ground), "E3": len(group), "E6": len(group), "E7": len(offsets)}
+    return {**sample_info(group), "median_base": med([base(b) for b in group]),
+            "ground_sample": sample_info(ground), "median_ground_gap": med([b["ground_gap"] for b in ground]),
+            "median_abs_ground_gap": med([abs(b["ground_gap"]) for b in ground]),
+            "median_lwh": {k: med([b[k] for b in group]) for k in "lwh"}, "fraction_inside_4_3": inside / len(group),
+            "yaw_sample": sample_info(paired), "offset_sample": sample_info(offsets), "median_center_distance": med([b["center_distance"] for b in offsets]),
+            "sparse_boxes": len(group) - len(offsets), "empty_boxes": sum(b["point_count"] == 0 for b in group),
+            "box_flags": {code: {"count": counts[code], "eligible": n, "rate": counts[code] / n if n else None}
+                          for code, n in eligible.items()} | dict.fromkeys(("E4", "E5", "E8"))}
 
 
 def read_lot(path):
@@ -180,10 +288,19 @@ def run(lots):
     for name, (lot_dir, path) in lots.items():
         boxes = read_lot(path)
         ctx = LotContext(lot_dir, boxes)
+        ctx.groups = defaultdict(list)
         for box in boxes:
+            measure_box(box, ctx)
+            box["codes"] = set()
             for rule_name, rule in box_rules:
-                flags.extend((name, box["frame"], box["box_id"], box["label"], code, rule_name)
-                             for code in rule(box, ctx))
+                codes = rule(box, ctx)
+                box["codes"].update(codes)
+                flags.extend((name, box["frame"], box["box_id"], box["label"], code, rule_name) for code in codes)
+            ctx.groups[box["label"]].append(box)
+        ctx.stats = {cls: class_stats(group, cls) for cls, group in ctx.groups.items()}
+        for stats in ctx.stats.values():
+            stats["fraction_of_lot"] = stats["n"] / len(boxes)
+        table.extend(class_table(name, boxes))
         entries = []
         for rule_name, rule in lot_rules:
             result = rule(boxes, ctx)
@@ -192,8 +309,10 @@ def run(lots):
             if result.get("flag"):
                 entries.append({"lot": name, "flag": True, "type": result["type"],
                                 "evidence": result.get("evidence", {}), "rule": rule_name})
-        report.extend(entries or [{"lot": name, "flag": False, "type": "L-NONE", "evidence": {}}])
-        table.extend(class_table(name, boxes))
+        if not entries:
+            entries.append({"lot": name, "flag": False, "type": "L-NONE", "evidence": {}})
+        entries[0]["evidence"]["class_stats"] = ctx.stats
+        report.extend(entries)
     return report, flags, table
 
 
