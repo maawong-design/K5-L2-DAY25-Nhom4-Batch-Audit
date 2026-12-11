@@ -46,7 +46,7 @@ Mỗi ô là **số box có ít nhất một cờ P2 / số box** trong dải. M
 
 Chạy lại P2 trên hai task lấy số liệu qua CVAT cho bản xoay 38 Cyclist thêm π rad. Tín hiệu lệch >135° giảm từ 7/17 xuống 3/17. Cả 38/38 giữ cùng tập điểm LiDAR; E2 giữ 15/37. Giữ bản gốc vì phép so với Car gần chưa xác nhận đầu–đuôi. Ca ưu tiên bàn giao là `s03f14:p25` và `s03f45:p3`.
 
-### Lo4 · Ưu tiên bản thử giữ đáy Car
+### Lo4 · Giữ bản gốc tạm, giữ bản thử để đối chiếu
 
 Chạy P2 trên bản thử tăng dài/rộng/cao 1,15 và giữ đáy. Cờ L-SIZE mất vì cả ba trung vị Car vào Bảng 4.3. Cờ L-XY còn và E7 tăng; hộp mở rộng thu thêm điểm nên có thể dịch trọng tâm điểm, trong khi tâm x/y của box giữ nguyên. Cần xem biên và nguồn điểm trước khi quyết định dùng bản thử làm tệp cuối.
 
@@ -61,7 +61,7 @@ Chạy P2 trên bản thử tăng dài/rộng/cao 1,15 và giữ đáy. Cờ L-S
 | Khoảng cách tâm–trọng tâm điểm, trung vị (m) | 0,914 | 1,061 |
 | Số điểm trong box, trung vị | 46 | 109 |
 
-`s05f09:p1` (`pp_id=949`) vẫn còn cờ E3 và đáy cao khoảng 0,36 m. Ở `s03f52:p14`, 136/240 điểm thêm nằm ở hoặc dưới mốc ground gốc +0,15 m. Hai box khác để xác minh độc lập là `s05f09:p19` (`pp_id=278`) và `s02f06:p6` (`pp_id=93`). [Đối chiếu từng box qua API](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
+`s05f09:p1` (`pp_id=949`) vẫn còn cờ E3 và đáy cao khoảng 0,36 m. Ở `s03f52:p14`, 136/240 điểm thêm nằm ở hoặc dưới mốc ground gốc +0,15 m; khi thay mốc thành +0,10 hoặc +0,20 m, số điểm là 82/240 hoặc 140/240. Ở hai ca kiểm độc lập `s05f09:p19` (`pp_id=278`) và `s02f06:p6` (`pp_id=93`), bản thử vào Bảng 4.3 và số điểm tương ứng là 207 → 613 và 63 → 199. Các phép đo chưa phân biệt hết điểm thân xe, nền và vật bên cạnh. P3 tạm giữ bản gốc làm đầu vào hiện tại để nhóm quyết định sau xác minh. [Đối chiếu từng box qua API](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
 
 ## 4. So với Day 24
 
