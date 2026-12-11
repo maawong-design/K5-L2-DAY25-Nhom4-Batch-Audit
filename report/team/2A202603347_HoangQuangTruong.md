@@ -8,7 +8,7 @@ Nhóm 4 · Day 25
 | T4 vòng 1 · lo5 | Ưu tiên Pedestrian. | 7/10 cờ E2, trung vị chênh đáy +0,494 m. | Xem chân vật và mặt đường/vỉa trên `s02f33:p18`, `s05f19:p31`. |
 | T4 vòng 2 · lo3 | Chưa áp xoay 180° cho Cyclist. | Tín hiệu yaw >135° giảm 7/17 xuống 3/17 sau thử. Car gần nhất có thể chạy hướng khác. | Đối chiếu đầu–đuôi ở `s01f33:p23`, `s03f14:p25` và `s03f45:p3`. |
 | T4 vòng 2 · lo4 | Giữ bản gốc tạm. Bản thử +15% giữ đáy được lưu để đối chiếu. | E3 theo P2 135 → 74; E2 cùng mốc nền 36/128 → 36/128; E7 120/126 → 128/132. | Kiểm hai box ngoài nhóm xác nhận và kiểm lại `s05f09:p1`. |
-| T4 vòng 3 · lo1, lo2 | Đã có ca so sánh cho vòng xác minh trên bản gốc. | Lo1 Cyclist `s01f59:p12` có chênh đáy +0,818 m; lo2 Cyclist `s01f44:p26` dài 0,843 m. | P2 đã gửi chỉ số và ca trên bản gốc. Chờ xác nhận hoặc bản sửa cuối rồi đối chiếu đúng vật trong CVAT. |
+| T4 vòng 3 · lo1, lo2 | Đã có ca so sánh cho vòng xác minh trên bản gốc. | P2 báo E6 ở `lo1:s03f49:p18` và `lo1:s03f21:p19`; chỉnh `lo2:s01f44:p27`, xóa `lo2:s05f28:p16`. P3 đã đối chiếu đủ 4 box trên pre-label gốc. | Chờ xác nhận tệp cuối lo1 và bản xuất lo2 để đo lại `p27`, kiểm xóa `p16` và xác minh độc lập. |
 | Cảnh báo script cần nghi ngờ | Cờ L-Z với Pedestrian lo3. | Đáy trung vị −1,73 m theo mốc toàn tập. Khi lấy nền cục bộ cho 7 box, trung vị chênh chỉ +0,005 m. | Xem góc cạnh và nền quanh vật trước khi quy lỗi. |
 | Box cần xem trước khi giữ | `lo4:s05f09:p1` còn E3 sau thử. | Dài 2,431 → 2,795 m, vẫn dưới cận có dung sai; đáy chênh gần +0,36 m. | Kiểm đủ thân xe và lớp. Chưa có quan sát CVAT để ghi đổi quyết định. |
 

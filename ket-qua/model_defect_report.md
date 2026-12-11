@@ -63,10 +63,15 @@ Chạy P2 trên bản thử tăng dài/rộng/cao 1,15 và giữ đáy. Cờ L-S
 
 `s05f09:p1` (`pp_id=949`) vẫn còn cờ E3 và đáy cao khoảng 0,36 m. Ở `s03f52:p14`, 136/240 điểm thêm nằm ở hoặc dưới mốc ground gốc +0,15 m; khi thay mốc thành +0,10 hoặc +0,20 m, số điểm là 82/240 hoặc 140/240. Ở hai ca kiểm độc lập `s05f09:p19` (`pp_id=278`) và `s02f06:p6` (`pp_id=93`), bản thử vào Bảng 4.3 và số điểm tương ứng là 207 → 613 và 63 → 199. Các phép đo chưa phân biệt hết điểm thân xe, nền và vật bên cạnh. P3 tạm giữ bản gốc làm đầu vào hiện tại để nhóm quyết định sau xác minh. [Đối chiếu từng box qua API](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
 
+### Lo1–lo2 · Đối chiếu ghi nhận của P2 trên bản gốc
+
+- **Lo1.** P2 ghi nhận hai cuboid Cyclist `s03f49:p18` và `s03f21:p19` nằm trên cây. Trên bản gốc, đáy hai box lệch nền +0,650 m và +1,673 m, nhưng vẫn chứa 26 và 35 điểm. Ngưỡng E6 của script (<5 điểm) bỏ sót cả hai ca P2 ghi E6. Chờ nhóm quyết định xử lý hai box trên tệp cuối. [Ghi nhận P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/e21063e)
+- **Lo2.** P2 báo chỉnh box xe thật `s01f44:p27` và xóa `s05f28:p16` sau xem CVAT. P3 đối chiếu đúng ID trên bản gốc ở 38,0 m và 39,6 m, lần lượt có 5 và 8 điểm. Hình học mới của `p27` và việc xóa đúng `p16` còn chờ bản xuất CVAT; số thứ tự box có thể đổi sau khi xóa. [Ghi nhận P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/2ea19e3)
+
 ## 4. So với Day 24
 
 Ở `s01f44`, vòng 1 sửa chiều dài riêng một Pedestrian (ID 101) và bổ sung một Cyclist bị bỏ sót (ID 251). Cùng là lỗi hình học, nhưng lo4 có dấu hiệu trên một class xuyên cả 6 frame. E2 từng xuất hiện rải rác ở Day 24; ở lo6, dấu hiệu cùng chiều trên nhiều frame và hai class mạnh hơn. Đối chiếu lịch sử và giới hạn của T1 nằm ở [báo cáo pre-label](prelabel_report.md).
 
 ## 5. Chưa xem
 
-Cần camera để phân xử E1/E4/E8 và xác nhận E5/E6. Các box xa, vật bị che, 2 Bus lo2 và các class hiếm cần giữ mẫu số cạnh kết luận. P2 đã bàn giao cờ trên bản gốc của lo1/lo2; chưa có tệp sau sửa hoặc xác nhận giữ nguyên để P3 xác minh đúng phiên bản. T6 chưa có QC và `diagnosis.json` của nhóm để duyệt `root_cause`. Nếu cân nhắc Hold/Rework ở lo3, ghi rõ thiếu xác nhận đầu–đuôi. Với lo4, chỉ chốt nguyên nhân `quy trình` nếu đối chiếu dữ liệu trước/sau xuất chứng minh một hệ số co được áp vào Car. Nếu lô có dưới 8 box hợp lệ, nhóm ghi `qc_shortfall` và giữ Hold theo hướng dẫn. Ba phiếu có frame/box cụ thể ở [TK-1](tickets/TK-1.md), [TK-2](tickets/TK-2.md) và [TK-3](tickets/TK-3.md).
+Cần camera để phân xử E1/E4/E8 và xác nhận E5/E6. Các box xa, vật bị che, 2 Bus lo2 và các class hiếm cần giữ mẫu số cạnh kết luận. P2 đã bàn giao quan sát lo1 và hai thao tác sửa lo2 trong nhật ký. Vòng 3 còn chờ quyết định cuối lo1 và tệp xuất sau sửa lo2. T6 chưa có QC và `diagnosis.json` của nhóm để duyệt `root_cause`. Nếu cân nhắc Hold/Rework ở lo3, ghi rõ thiếu xác nhận đầu–đuôi. Với lo4, chỉ chốt nguyên nhân `quy trình` nếu đối chiếu dữ liệu trước/sau xuất chứng minh một hệ số co được áp vào Car. Nếu lô có dưới 8 box hợp lệ, nhóm ghi `qc_shortfall` và giữ Hold theo hướng dẫn. Ba phiếu có frame/box cụ thể ở [TK-1](tickets/TK-1.md), [TK-2](tickets/TK-2.md) và [TK-3](tickets/TK-3.md).

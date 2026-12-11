@@ -20,6 +20,6 @@
 |---|---|---|
 | T1 | Job CVAT dự thảo `s01f44` có 43 pre-label; phép đo lịch sử và danh sách `pp_id` 0–9 | Coach/P1 xác nhận frame và CSV nhãn Day 24 v1; cần CSV xuất sau lượt rà T1. |
 | T4 · lo3–lo4 | Nhật ký API/LiDAR, các box và phiên bản CVAT để đối chiếu | Người giữ task xác nhận hướng Cyclist lo3 và biên, đỉnh, đáy Car lo4 qua CVAT. P3 giữ bản gốc hiện tại cho hai lô. |
-| T4 · lo1–lo2 | Đã nối dữ liệu gốc với các ca cảnh báo do P2 bàn giao | P2 xác nhận giữ gốc hoặc gửi tệp cuối có định danh box. P3 đối chiếu vòng 3; P2 chạy lại `batch_report_sau_sua.json` khi nhóm đã chốt tệp sáu lô. |
+| T4 · lo1–lo2 | P3 đã đối chiếu 4 ID trên bản gốc với nhật ký P2. Lo1: P2 báo 2 cuboid Cyclist nằm trên cây. Lo2: P2 báo chỉnh `s01f44:p27` và xóa `s05f28:p16` trên CVAT. | Lo1 chờ quyết định giữ/xóa 2 cuboid. Lo2 chờ bản xuất sau sửa có hình học `p27` và trạng thái xóa `p16`. P3 chưa xác minh bản cuối. P2 chạy lại `batch_report_sau_sua.json` sau khi nhóm chốt tệp sáu lô. |
 | T6 · QC và quyết định | Đã nêu giới hạn của cờ yaw, footprint và trọng tâm điểm | P1/P4 đưa QC và `diagnosis.json` để P3 kiểm bằng chứng sau sửa, `final_file` và `root_cause` của Hold/Rework. |
 | T7–T8 · Phản biện | Số liệu, hai câu hỏi và kết luận P3 trước phản biện đã có | Kết luận Coach/nhóm để ghi ý giữ hoặc đổi quyết định sau phản biện. |
