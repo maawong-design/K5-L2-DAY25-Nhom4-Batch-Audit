@@ -1,0 +1,15 @@
+lot,frame,box_id,class,pass,reviewer,opened,code,level,scope,fixed,note
+lo1,s01f59,p12,Cyclist,verify,P3,N,E2,,box,N,Ứng viên trên bản gốc pp_id=265; đáy cao 0.818 m so với nền cục bộ; chờ bản P2
+lo2,s01f44,p26,Cyclist,verify,P3,N,E3,,box,N,Ứng viên trên bản gốc; chiều dài 0.843 m; dữ liệu thiếu pp_id; chỉ đối chiếu vị trí p26 ở bản gốc
+lo3,s01f33,p23,Cyclist,confirm,P3,N,,,box,N,Tín hiệu script pp_id=802; lệch 153.6 độ so với Car gần; cần xem đúng hướng vật
+lo3,s03f14,p25,Cyclist,confirm,P3,N,,,box,N,Tín hiệu script pp_id=787; lệch 177.3 độ so với Car gần; cần xem đúng hướng vật
+lo3,s03f45,p3,Cyclist,confirm,P3,N,,,box,N,Tín hiệu script pp_id=957; lệch 175.7 độ so với Car gần; cần xem đúng hướng vật
+lo4,s03f52,p14,Car,confirm,P3,N,E3,,box,N,Cờ starter pp_id=792; 3.721 × 1.436 × 1.240 m trên bản gốc
+lo4,s04f07,p2,Car,confirm,P3,N,E3,,box,N,Cờ starter pp_id=698; 3.195 × 1.429 × 1.233 m trên bản gốc
+lo4,s05f09,p1,Car,confirm,P3,N,E3,,box,N,Cờ starter pp_id=949; dài 2.431 m gốc và 2.795 m sau thử; cần phân xử
+lo4,s02f06,p27,Car,verify,P3,N,E3,,box,N,Ứng viên xác minh khác nhóm xác nhận pp_id=777; E3 chỉ trên bản gốc; số điểm 447 → 551
+lo4,s04f27,p9,Car,verify,P3,N,E3,,box,N,Ứng viên xác minh khác nhóm xác nhận pp_id=416; E3 chỉ trên bản gốc; chưa mở CVAT
+lo5,s02f33,p18,Pedestrian,report,P3,N,E2,,box,N,Cờ starter pp_id=124; đáy cao 1.065 m so với nền cục bộ
+lo5,s05f19,p31,Pedestrian,report,P3,N,E2,,box,N,Cờ starter pp_id=754; đáy cao 0.742 m so với nền cục bộ
+lo6,s01f43,p19,Car,report,P3,N,E2,,box,N,Cờ starter pp_id=996; đáy cao 0.557 m so với nền cục bộ
+lo6,s02f34,p29,Car,report,P3,N,E2,,box,N,Cờ starter pp_id=602; đáy cao 0.799 m so với nền cục bộ

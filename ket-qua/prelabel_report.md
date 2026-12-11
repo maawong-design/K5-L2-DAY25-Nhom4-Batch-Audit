@@ -1,0 +1,34 @@
+# Pre-label có tiết kiệm công không · Nhóm 4
+
+## T1 · Đối chiếu lịch sử Day 24
+
+Frame `s01f44` của đoạn L3. Đầu vào là `local/pre_L3.csv` từ PointPillars và snapshot CVAT sau vòng 1 `ket-qua/snapshots/r1_L3_T.csv` của Day 24. Snapshot có trong commit `1243e16`. Chạy `scripts/prelabel.py cost ... --frame s01f44` của Day 25 với bán kính 50 m và ngưỡng ghép BEV IoU 0,5.
+
+| So sánh | Giữ | Sửa | Xóa | Thêm | Công sửa |
+|---|---:|---:|---:|---:|---:|
+| Pre-label → snapshot vòng 1, cả frame | 42 | 1 | 0 | 1 | 1,5 |
+| Pre-label → snapshot vòng 1, chỉ 10 box đầu theo `pp_id` | 10 | 0 | 0 | 0 | 0 |
+| Pre-label → Day 24 v1 do Coach chỉ định | | | | | Chờ CSV v1 |
+| Bản sửa T1 → Day 24 v1 do Coach chỉ định | | | | | Chờ job T1 và CSV v1 |
+
+Vẽ từ đầu 44 box tốn 44 đơn vị. Công sửa theo phép đo lịch sử là 1,5 đơn vị, tiết kiệm 96,6% ở frame này. Lượt hiện tại dùng snapshot có sẵn. Mười box đầu giữ nguyên hình học qua snapshot chỉ cho biết các box tương ứng đã được giữ ở vòng 1. Các so sánh chính thức với v1 còn thiếu dữ liệu; bản xuất Day 24 có cột `provenance=mo_phong_lidar` trên nhánh khác không được lấy làm v1.
+
+Chạy checker Day 24 `ket-qua/checks.py` trên 43 box gốc trả về 16 cờ. Checker bắt E3 cho `s01f44:p24` (ID 101 trong snapshot, chiều dài 1,14 → 0,90 m). Checker duyệt box sẵn có và bỏ sót vật Cyclist ở 9,3 m được bổ sung thành ID 251 trong vòng 1. Dữ kiện sửa đến từ bàn giao Day 24.
+
+## Ba box có căn cứ giữ trong snapshot
+
+| Frame | Box · `pp_id` | Class | `pp_score` | Căn cứ |
+|---|---|---|---:|---|
+| s01f44 | p1 · 0 | Car | 0,9748 | 10,4 m, hình học giữ nguyên ở ID 78 |
+| s01f44 | p2 · 1 | Car | 0,9580 | 8,9 m, hình học giữ nguyên ở ID 79 |
+| s01f44 | p3 · 2 | Car | 0,9571 | 16,7 m, hình học giữ nguyên ở ID 80 |
+
+## Ba box cần đối chiếu thêm
+
+| Frame | Box · `pp_id` | Class | `pp_score` | Căn cứ |
+|---|---|---|---:|---|
+| s01f44 | p8 · 7 | Car | 0,7772 | Checker cờ E1; hướng trong snapshot giữ nguyên và cần góc camera để phân xử |
+| s01f44 | p23 · 22 | Car | 0,4830 | Checker cờ E2 và E7; cần đối chiếu mặt đường và tâm vật |
+| s01f44 | p24 · 23 | Pedestrian | 0,4690 | Cờ E3 và đã thu chiều dài từ 1,14 xuống 0,90 m ở vòng 1 |
+
+Ở frame này, ba Car 8,9–16,7 m có `pp_score` ≥ 0,95 là ứng viên dùng lại. Trường hợp `p8` cho thấy phải kiểm hướng riêng. Trường hợp ID 251 cho thấy điểm tin cậy của các box sẵn có không đo được vật bị bỏ sót.
