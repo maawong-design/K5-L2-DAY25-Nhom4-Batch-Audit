@@ -19,3 +19,5 @@ lo1,s03f49,p18,Cyclist,verify,P3,N,E2,,box,N,Cờ trên bản gốc P2 14e3e82; 
 lo1,s03f21,p19,Cyclist,verify,P3,N,E2,,box,N,Cờ trên bản gốc P2 14e3e82; pp_id=309; đáy cao 1.673 m. Chờ bản P2 xác nhận để làm vòng 3.
 lo2,s01f44,p27,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 5 điểm ở 38.0 m. Dùng frame và vị trí box trên bản gốc, chờ bản P2 xác nhận để làm vòng 3."
 lo2,s05f28,p16,Car,verify,P3,N,E7,,box,N,"Cờ trên bản gốc P2 14e3e82; 8 điểm ở 39.6 m. Dùng frame và vị trí box trên bản gốc, chờ bản P2 xác nhận để làm vòng 3."
+lo1,s03f49,p18,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
+lo1,s03f21,p19,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
