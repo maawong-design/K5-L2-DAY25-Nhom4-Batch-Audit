@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-Đo 1.060 box trong bán kính 50 m trên 36 frame. Chạy lại script P2 ở commit `14e3e82` và kiểm khớp báo cáo cùng 1.689 cờ trên 956 box khác nhau với GitHub. Dấu hiệu lặp rõ nhất trong phần P3 của lo4 là kích thước Car bị hụt. Ở lo3, chỉ số so hướng với Car gần giúp chọn box kiểm camera. Nhật ký P3 hiện ghi 0 lượt mở box. [Báo cáo P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/blob/14e3e82/ket-qua/batch_report.json)
+Đo 1.060 box trong bán kính 50 m trên 36 frame. Chạy lại script P2 ở commit `14e3e82` và kiểm khớp báo cáo cùng 1.689 cờ trên 956 box khác nhau với GitHub. Dấu hiệu lặp rõ nhất trong phần P3 của lo4 là kích thước Car bị hụt. Ở lo3, chỉ số so hướng với Car gần giúp chọn box kiểm camera. P3 đối chiếu số liệu và tệp xuất; lượt mở trực tiếp do P2 và P4 ghi ở các nhánh của nhóm. [Báo cáo P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/blob/14e3e82/ket-qua/batch_report.json)
 
 ## 2. Class × khoảng cách × lô
 
@@ -35,12 +35,12 @@ Mỗi ô là **số box có ít nhất một cờ P2 / số box** trong dải. M
 
 | Lô | Dấu hiệu đo được | Nguyên nhân cần phân biệt |
 |---|---|---|
-| lo1 | Cyclist có 31/67 đáy cao quá 0,30 m, 4/67 đáy thấp quá ngưỡng. | Chờ bản P2 và đối chiếu nền/camera; kiểm offset xuất nhãn và sai số nền cục bộ. |
+| lo1 | Cyclist có 31/67 đáy cao quá 0,30 m, 4/67 đáy thấp quá ngưỡng. | Đã xác minh tệp cuối bỏ 2 box ảo P2 ghi nhận. Kiểm các Cyclist thật còn lại trước khi quy offset xuất nhãn. |
 | lo2 | Cyclist có 8/30 cờ E3 ở 3 frame; 0/3 cặp Cyclist–Car gần nhất lệch yaw >135°. | Mẫu yaw quá ít. Tách chiều dài và chiều cao, kiểm lỗi rải rác trước khi sửa cả class. Ở Car, tất cả 61 box có E7; tín hiệu cũng xuất hiện ở Car của các lô khác. |
 | lo3 | Cyclist lệch yaw >135° so với Car gần nhất ở 7/17 cặp, trên 4 frame; lo1 9/35 và lo6 10/27. Starter cờ L-Z do 7 Pedestrian có đáy trung vị −1,73 m theo mốc toàn tập; trung vị chênh so với nền tại chỗ chỉ +0,005 m. | So Car với Cyclist có thể chọn xe đi hướng khác. Ưu tiên 2–3 box xem đầu/đuôi; kiểm nền tại chỗ trước khi quy L-Z. |
 | lo4 | 0/135 Car trong cả ba dải kích thước Bảng 4.3, so với 84/138 ở lo3 và 85/123 ở lo5. | Giả thuyết lớp Car bị co khi xuất nhãn; so kích thước trước/sau chuyển đổi để phân biệt quy trình với đầu ra model. |
-| lo5 | Pedestrian có 7/10 E2 và 8/10 E3 theo P2; 6 đáy cao và 1 thấp. Trung vị +0,494 m, trong khi Car +0,143 m, Cyclist +0,026 m. | Chưa đủ để quy lỗi cả lô. Kiểm vỉa, mặt dốc và hướng nhìn cạnh ở các frame trong TK-3. |
-| lo6 | 90/117 Car và 40/56 Cyclist có đáy cao >0,30 m; trung vị +0,518 m và +0,555 m. | Ưu tiên kiểm offset z/tọa độ xuất nhãn cùng P1, rồi đối chiếu nền/đỉnh vật trước và sau. |
+| lo5 | Pedestrian có 7/10 E2 và 8/10 E3 theo P2; 6 đáy cao và 1 thấp. Trung vị +0,494 m, trong khi Car +0,143 m, Cyclist +0,026 m. | P4 xác nhận 5/5 ứng viên nổi là box ảo trên cây, bụi hoặc cột cạnh cây. Đối chiếu bản xóa trên nhánh P4 trước khi quy L-Z cho người thật. |
+| lo6 | 90/117 Car và 40/56 Cyclist có đáy cao >0,30 m; trung vị +0,518 m và +0,555 m. | P4 xác nhận 4/4 ứng viên L-Z/L-YAW đã mở là box ảo. Đối chiếu nền và đỉnh ở vật thật trước khi quy offset z cho lô. |
 
 ### Lo3 · Giữ bản gốc
 
@@ -63,10 +63,11 @@ Chạy P2 trên bản thử tăng dài/rộng/cao 1,15 và giữ đáy. Cờ L-S
 
 `s05f09:p1` (`pp_id=949`) vẫn còn cờ E3 và đáy cao khoảng 0,36 m. Ở `s03f52:p14`, 136/240 điểm thêm nằm ở hoặc dưới mốc ground gốc +0,15 m; khi thay mốc thành +0,10 hoặc +0,20 m, số điểm là 82/240 hoặc 140/240. Ở hai ca kiểm độc lập `s05f09:p19` (`pp_id=278`) và `s02f06:p6` (`pp_id=93`), bản thử vào Bảng 4.3 và số điểm tương ứng là 207 → 613 và 63 → 199. Các phép đo chưa phân biệt hết điểm thân xe, nền và vật bên cạnh. P3 tạm giữ bản gốc làm đầu vào hiện tại để nhóm quyết định sau xác minh. [Đối chiếu từng box qua API](audit_log.csv) · [Nhật ký sửa](fix_log.csv)
 
-### Lo1–lo2 · Đối chiếu ghi nhận của P2 trên bản gốc
+### Lo1–lo2 · Xác minh bản xuất cuối
 
-- **Lo1.** P2 ghi nhận hai cuboid Cyclist `s03f49:p18` và `s03f21:p19` nằm trên cây. Trên bản gốc, đáy hai box lệch nền +0,650 m và +1,673 m, nhưng vẫn chứa 26 và 35 điểm. Ngưỡng E6 của script (<5 điểm) bỏ sót cả hai ca P2 ghi E6. Chờ nhóm quyết định xử lý hai box trên tệp cuối. [Ghi nhận P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/e21063e)
-- **Lo2.** P2 báo chỉnh box xe thật `s01f44:p27` và xóa `s05f28:p16` sau xem CVAT. P3 đối chiếu đúng ID trên bản gốc ở 38,0 m và 39,6 m, lần lượt có 5 và 8 điểm. Hình học mới của `p27` và việc xóa đúng `p16` còn chờ bản xuất CVAT; số thứ tự box có thể đổi sau khi xóa. [Ghi nhận P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/2ea19e3)
+- **Lo1.** `lo1_fixed.json` trên main giảm 220 → 218 box và chỉ xóa hai Cyclist P2 xác nhận nằm trên cây, `s03f49:p18` (986) và `s03f21:p19` (309). Hai box gốc có 26 và 35 điểm, vượt ngưỡng dưới 5 điểm của cờ E6 tự động. Cần dùng cờ E2 và quan sát vật thể để phát hiện các ca như vậy. [Ghi nhận P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/e21063e) · [Bản cuối](lo1_fixed.json)
+- **Lo2.** Bản cuối giảm 145 → 144 box và xóa đúng Car `s05f28:p16`. Ở Car `s01f44:p27`, tâm chênh 0,00262 m; cả 7 thông số hình học đều khớp bản gốc làm tròn hai chữ số. Box còn 4 điểm thay vì 5, nên script không còn đủ mẫu đo trọng tâm và đổi cờ E7 thành E6. Bản xuất chưa cho bằng chứng dịch tâm vượt sai số làm tròn. [Bản xuất P2](https://github.com/maawong-design/K5-L2-DAY25-Nhom4-Batch-Audit/commit/69b3ba3)
+- P3 chạy lại script trên bộ tệp cuối của main và đối chiếu khớp toàn bộ 18 dòng trong `batch_report_sau_sua.json`. Lo1 còn L-Z, L-YAW, L-XY; lo2 còn L-XY. Đây là xác minh tệp và số đo. [Báo cáo batch sau sửa](batch_report_sau_sua.json)
 
 ## 4. So với Day 24
 
@@ -74,4 +75,6 @@ Chạy P2 trên bản thử tăng dài/rộng/cao 1,15 và giữ đáy. Cờ L-S
 
 ## 5. Chưa xem
 
-Cần camera để phân xử E1/E4/E8 và xác nhận E5/E6. Các box xa, vật bị che, 2 Bus lo2 và các class hiếm cần giữ mẫu số cạnh kết luận. P2 đã bàn giao quan sát lo1 và hai thao tác sửa lo2 trong nhật ký. Vòng 3 còn chờ quyết định cuối lo1 và tệp xuất sau sửa lo2. T6 chưa có QC và `diagnosis.json` của nhóm để duyệt `root_cause`. Nếu cân nhắc Hold/Rework ở lo3, ghi rõ thiếu xác nhận đầu–đuôi. Với lo4, chỉ chốt nguyên nhân `quy trình` nếu đối chiếu dữ liệu trước/sau xuất chứng minh một hệ số co được áp vào Car. Nếu lô có dưới 8 box hợp lệ, nhóm ghi `qc_shortfall` và giữ Hold theo hướng dẫn. Ba phiếu có frame/box cụ thể ở [TK-1](tickets/TK-1.md), [TK-2](tickets/TK-2.md) và [TK-3](tickets/TK-3.md).
+Cần xác nhận CVAT trực tiếp cho phần kiểm độc lập lo1–lo2. Bàn giao vòng 3 cho P4 dùng **bản gốc lo3 và lo4**, cùng phiên bản đang ghi trong `diagnosis.json`. Ở lo3, nhờ chiếu camera cho `s03f14:p25` và `s03f45:p3` để xác nhận đầu–đuôi. Ở lo4, xem biên, đỉnh và đáy của `s05f09:p19` và `s02f06:p6` trên bản gốc; phép tăng 15% vẫn là bản thử. [Nhật ký P3](audit_log.csv)
+
+Hồ sơ nhóm hiện có 60 dòng QC ngoại tuyến và các verdict dự thảo. Với Hold/Rework, nhóm đã điền `root_cause=model` cho lo4 và lo5. QC lo4 có 8/8 E3, gồm 6 nặng và 2 chính; câu giải thích “5/8” trong `decision.md` cần P1 đối chiếu. Tệp QC và batch trên main đang dùng lo5/lo6 gốc. P4 đã xuất lo5 riêng và báo sửa lo6 trên CVAT. Cần chốt tệp đầu vào trước khi chạy lại batch/QC cho hai lô này. [TK-2](tickets/TK-2.md) · [TK-3](tickets/TK-3.md)

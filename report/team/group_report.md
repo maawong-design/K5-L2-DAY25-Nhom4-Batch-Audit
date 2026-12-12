@@ -21,6 +21,12 @@ Nhóm đã chạy bộ kiểm tra trên 6 lô, sửa và xuất lại lo1/lo2, r
 - Nhật ký ghi 4 lượt mở trong ngân sách 40; sửa/verify T4 và QC T6 không cộng lẫn nhau. Fix log giữ riêng hai lần sửa lo1 và lịch sử thận trọng của lo3/lo4.
 - QC được tổng hợp trong `ket-qua/qc.csv`; các cờ E2/E3 dựa trên LiDAR và Bảng 4.3. Camera được chiếu từ calibration bằng script cục bộ. Đây là QC hỗ trợ ngoại tuyến, chưa thay cho việc P4 mở trực tiếp mọi annotation 3D trong giao diện CVAT.
 
+## Đối chiếu P3 sau bàn giao
+
+- P3 đã xác minh tệp cuối `lo1–lo2` và chạy lại batch trên đúng tệp của main. Lo1 xóa 2 box, lo2 xóa 1 box. Chỉ số mới của `lo2:s01f44:p27` khớp bản gốc làm tròn hai chữ số. [Nhật ký audit](../../ket-qua/audit_log.csv) · [Nhật ký sửa](../../ket-qua/fix_log.csv)
+- Bàn giao P4 xác minh vòng 3 trên **bản gốc lo3 và lo4**. Hai biến đổi thử được giữ làm đối chứng. Lo3 ưu tiên chiếu camera `s03f14:p25` và `s03f45:p3`. Lo4 ưu tiên xem biên và đáy `s05f09:p19` và `s02f06:p6`. [Chi tiết P3](../../ket-qua/model_defect_report.md)
+- Nhật ký `day25-p4` ghi thêm 9 lượt mở đã xác nhận E6 ở lo5–lo6, ngoài 4 lượt P2 trên main. Khi tổng hợp ngân sách hiện có ít nhất 13 lượt thực tế. Tệp lo5 đã sửa nằm trên nhánh P4; lo6 còn chờ bản xuất. [TK-2 lo6](../../ket-qua/tickets/TK-2.md) · [TK-3 lo5](../../ket-qua/tickets/TK-3.md)
+
 ## Bài học và việc cần chốt
 
 Nhóm ban đầu dễ đọc cờ E7 như lỗi định vị; so ảnh và LiDAR cho thấy nhiều box chỉ chứa một mặt xe nên trọng tâm điểm lệch. Ngược lại, kích thước Car lo4 thiếu nhất quán ở toàn bộ mẫu nên không thể bỏ qua theo vài box đẹp. Lỗi độ cao lo1/lo6 và size Pedestrian lo5/lo6 có dấu hiệu chung giữa lô, cần ghi ticket model thay vì đổ riêng cho một lô.
