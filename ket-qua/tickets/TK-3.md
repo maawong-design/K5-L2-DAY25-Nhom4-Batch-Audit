@@ -1,13 +1,8 @@
-# TK-3 · Cờ E2 tập trung ở Pedestrian lo5
+# TK-3 · Pedestrian ghost box ở lo5
 
-- **Mã** TK-3
-- **Lô** lo5
-- **Mức đề xuất** chinh
-- **Trạng thái** Mở, chờ kiểm CVAT
-- **Kiểu** E2
-- **Hiện tượng** 7/10 Pedestrian có |đáy − nền| > 0,30 m trên 5 frame có Pedestrian. Trong 7 ca, 6 cao hơn và 1 thấp hơn nền.
-- **Bằng chứng** Trung vị phần chênh có dấu +0,494 m (Car +0,143 m, Cyclist +0,026 m). P2 cũng báo 8/10 cờ E3, với chiều dài Pedestrian trung vị 0,982 m so với cận trên 0,90 m. Nền lấy từ vành lân cận, nên vỉa hoặc dốc có thể làm sai mốc. Xem [báo cáo](../model_defect_report.md) và [nhật ký](../audit_log.csv).
-- **Ví dụ** `s02f33:p18`, `pp_id=124`, 16,30 m, +1,065 m; `s05f19:p31`, `pp_id=754`, 22,37 m, +0,742 m.
-- **Tác động** Sai mốc đáy có thể làm mất phần chân trong nhãn. Tập Pedestrian có 10 box nên cần xác nhận từng góc nhìn trước khi suy rộng.
-- **Đề nghị** Xem góc cạnh/camera, phân biệt chân vật với mặt đường và vỉa; nếu cờ được xác nhận, kiểm lại cách ước lượng z cho Pedestrian.
-- **Đã làm** P3 đọc lô theo phân công và chọn hai ca để bàn giao vòng mở box.
+- **Mã / lô:** TK-3 / lo5
+- **Trạng thái:** P4 xóa 5 ghost đã xác nhận trên CVAT; P1 hỗ trợ xóa thêm 2 box sau camera projection/crop LiDAR ngoại tuyến. Còn ca E6 trong mẫu cần P4 xác nhận.
+- **Bằng chứng:** P4 xác nhận E6 ở `s02f33:p18` (124), `s01f18:p21` (487), `s05f19:p7` (885), `s05f19:p31` (754), `s01f40:p29` (634). P1 ghi thêm `s02f33:p4` và `s04f13:p26`, có chú thích rõ không mở CVAT GUI.
+- **File sau sửa:** 175 box; task local được tái tạo, export API khớp số box/hình học. Batch không còn L-SIZE; còn L-YAW và L-XY.
+- **QC sau sửa:** 12 box ngoại tuyến, có 2 E6; một ca Pedestrian `s01f40:p23` chiếu lên cây/bụi trong khi người gần đó ở ngoài box. Chưa xóa ca này vì cần P4 xác nhận trong CVAT.
+- **Hành động:** P4 mở `s01f40:p23` và các ca E2 còn lại trên giao diện 3D, xác nhận object/ground rồi cập nhật log và export nếu sửa.

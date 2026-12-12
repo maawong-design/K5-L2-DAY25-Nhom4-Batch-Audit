@@ -1,13 +1,8 @@
-# TK-2 · Đáy Car và Cyclist cao so với nền ở lo6
+# TK-2 · Đáy Car/Cyclist cao và ghost box ở lo6
 
-- **Mã** TK-2
-- **Lô** lo6
-- **Mức đề xuất** chinh
-- **Trạng thái** Mở, chờ kiểm CVAT
-- **Kiểu nghi ngờ** L-Z / E2
-- **Hiện tượng** 90/117 Car và 40/56 Cyclist đo được nền có đáy cao hơn 0,30 m; trung vị độ lệch tương ứng +0,518 m và +0,555 m.
-- **Bằng chứng** Car có cờ cùng chiều trên cả 6 frame. Xem [báo cáo](../model_defect_report.md) và [nhật ký](../audit_log.csv).
-- **Ví dụ** `s01f43:p19`, `pp_id=996`, Car, +0,557 m; `s02f34:p29`, `pp_id=602`, Car, +0,799 m.
-- **Tác động** Box có thể thiếu phần tiếp xúc với mặt đường. Nếu dùng trực tiếp, sai lệch z cùng chiều sẽ lặp qua nhiều frame và class.
-- **Đề nghị** So quy ước tâm/đáy và offset hệ tọa độ trước/sau xuất. Kiểm hình chiếu cạnh, đáy và đỉnh của box ở hơn một frame.
-- **Đã làm** P3 đo số liệu từ script và bàn giao dấu hiệu cho vòng sửa lo6 của P1.
+- **Mã / lô:** TK-2 / lo6
+- **Trạng thái:** 4 ghost P4 đã xóa; còn Rework để xác minh L-Z/L-SIZE trên vật thật.
+- **Bằng chứng mở box:** P4 xác nhận 4/4 ứng viên ban đầu là ghost trên CVAT: Car `s04f47:p14` (818), `s03f57:p7` (784), Cyclist `s01f56:p6` (918), `s02f34:p10` (468). Tệp final có 188 box, khớp lần xuất local đã nạp lại qua API.
+- **QC sau sửa:** 9 box ngoại tuyến; E2 6/9. Đây là tín hiệu cần P4 kiểm trực tiếp, không được xem là xác nhận ground bằng ảnh chiếu.
+- **Hành động:** Mở nhiều Car/Cyclist trên CVAT, xem đáy/đỉnh và mặt đường; nếu có thay đổi thì ghi trước/sau vào audit/fix log rồi chạy batch lại.
+- **Giới hạn:** P1 chưa thao tác GUI cho mẫu QC; QC ngoại tuyến không xác nhận box còn lại đúng/sai.
