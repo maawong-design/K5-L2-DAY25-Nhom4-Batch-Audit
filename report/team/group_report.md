@@ -29,3 +29,7 @@ QC phản ánh lỗi box còn sót trong mẫu, không tự sửa các ca đó. 
 ## Trạng thái nộp
 
 Hồ sơ đã có các tệp cấu trúc chính và báo cáo cá nhân theo TEAM.md. Trước khi mô tả bài là đã kiểm duyệt đầy đủ, P4 cần mở các box E6 lo1, E4 lo2/lo3 và E6 lo5/lo6 trong CVAT, xác nhận nhãn/đối tượng và cập nhật log nếu có sửa. Từng thành viên cũng cần xác nhận exit ticket của mình. LMS không kết nối trong phiên này; Coach cần nhận URL fork do thành viên nộp trên LMS.
+
+## T7–T8 · Bản trình bày gửi Coach
+
+`ket-qua/present.pdf` đã được tạo lại theo 60 mẫu QC và các quyết định ở trên. Repo chưa có đáp án hoặc phản hồi Coach, nên đây là phán quyết ban đầu; nhóm không tạo `verdict_revised.json` khi chưa có bằng chứng phản biện. Mỗi thành viên nộp URL fork này trên LMS bằng tài khoản cá nhân.
