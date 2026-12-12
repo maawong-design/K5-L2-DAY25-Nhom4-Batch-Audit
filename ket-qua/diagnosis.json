@@ -5,19 +5,26 @@
       "flag": true,
       "type": "L-Z",
       "scope": "Cyclist/Pedestrian",
-      "fix": {"drop": ["s03f49:p18", "s03f21:p19"]},
-      "evidence": "QC ngoại tuyến E2 6/11; batch sau sửa còn L-Z. Lo6 cho thấy cùng kiểu base cao; theo luật README, ghi nhận lỗi model dùng chung và Release. Xóa hai false positive P2 xác nhận ở hai frame cây.",
-      "verdict": "Release",
+      "fix": {
+        "drop": [
+          "s03f49:p18",
+          "s03f21:p19"
+        ]
+      },
+      "evidence": "QC ngoại tuyến: E6 6/10 và E2 5/10; batch còn L-Z. P2 xác nhận 2 Cyclist trên cây đã xóa. Các E6 mới là ca cần P4 mở CVAT, chưa khẳng định đã sửa.",
+      "verdict": "Rework",
       "root_cause": "model",
-      "opened": 11,
+      "opened": 10,
       "final_file": "lo1_fixed.json"
     },
     "lo2": {
       "flag": true,
       "type": "L-XY",
       "scope": "Car/Truck",
-      "fix": {"reviewed_snapshot": "lo2_fixed.json"},
-      "evidence": "QC 9 mẫu có 2 lỗi mức chính/nặng, không lặp cùng chiều kích thước; L-XY xuất hiện ở nhiều lô và tâm điểm LiDAR có thể lệch do chỉ thấy bề mặt. Giữ Release, theo dõi riêng box nghi vấn.",
+      "fix": {
+        "reviewed_snapshot": "lo2_fixed.json"
+      },
+      "evidence": "QC 9 mẫu; lỗi chính rải rác, E3 nhiều nhất 2/9. Batch chỉ còn L-XY; giữ Release và đưa box nghi sai lớp vào ticket CVAT.",
       "verdict": "Release",
       "root_cause": "model",
       "opened": 9,
@@ -26,10 +33,11 @@
     "lo3": {
       "flag": true,
       "type": "L-Z",
-      "scope": "Pedestrian",
+      "scope": "Pedestrian/Cyclist",
       "fix": {},
-      "evidence": "QC 12 mẫu có E2 2/12, không lặp đủ để kết luận lỗi cả lô; giữ pre-label gốc vì phép xoay Cyclist 180 độ chỉ cải thiện heuristic so với Car gần nhất, chưa xác nhận đầu/đuôi.",
+      "evidence": "QC 12 mẫu; E2 2/12, không lặp quá 30%. Giữ pre-label gốc vì heuristic yaw Cyclist–Car chưa xác nhận đầu/đuôi bằng camera.",
       "verdict": "Release",
+      "root_cause": "model",
       "opened": 12,
       "final_file": ""
     },
@@ -38,7 +46,7 @@
       "type": "L-SIZE",
       "scope": "Car",
       "fix": {},
-      "evidence": "8/8 Car mẫu ngoài Bảng 4.3; E3 8/8 gồm 6 nặng và 2 chính. Thử scale 1.15 đưa median vào khoảng nhưng chưa xác nhận biên vật bằng camera; giữ file gốc hiện tại và trả model sửa.",
+      "evidence": "8/8 Car QC ngoài Bảng 4.3; 5/8 E3 mức chính/nặng. Bản scale thử chưa xác minh biên xe nên giữ file gốc và trả Rework.",
       "verdict": "Rework",
       "root_cause": "model",
       "opened": 8,
@@ -46,26 +54,40 @@
     },
     "lo5": {
       "flag": true,
-      "type": "L-SIZE",
-      "scope": "Pedestrian",
-      "fix": {},
-      "evidence": "Batch L-SIZE dựa trên 10 Pedestrian nhưng QC ngẫu nhiên chỉ có 1 Pedestrian; box này trong khoảng. Mẫu chưa đại diện cho class có cảnh báo nên Hold, cần bổ sung QC Pedestrian trước khi Release/Rework.",
-      "verdict": "Hold",
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "drop": [
+          "s02f33:p18",
+          "s01f18:p21",
+          "s05f19:p7",
+          "s05f19:p31",
+          "s01f40:p29",
+          "s02f33:p4",
+          "s04f13:p26"
+        ]
+      },
+      "evidence": "Đã bỏ 7 Pedestrian false positive có ghi audit/fix log; batch không còn L-SIZE. QC 12 mẫu có lỗi lẻ E6/E2, chưa lặp quá 30%; Release và giữ các ca nghi vấn để Coach xem.",
+      "verdict": "Release",
       "root_cause": "model",
       "opened": 12,
-      "final_file": ""
+      "final_file": "lo5_fixed.json"
     },
     "lo6": {
       "flag": true,
       "type": "L-Z",
       "scope": "Car/Cyclist/Pedestrian",
-      "fix": {},
-      "evidence": "QC E2 5/8 và batch còn L-Z; lỗi đáy cao cùng hướng với lo1, kèm L-SIZE Pedestrian cùng lo5. Phân loại lỗi model dùng chung; Release theo luật README và tạo ticket theo dõi.",
-      "verdict": "Release",
+      "fix": {
+        "drop": [
+          "P4: 4 ghost boxes"
+        ]
+      },
+      "evidence": "P4 xóa 4 ghost; QC ngoại tuyến còn E2 6/9, batch còn L-Z/L-SIZE. Trả Rework để xác minh offset z và size qua CVAT trên nhiều frame/class.",
+      "verdict": "Rework",
       "root_cause": "model",
-      "opened": 8,
-      "final_file": ""
+      "opened": 9,
+      "final_file": "lo6_fixed.json"
     }
   },
-  "qc_method": "QC ngoại tuyến: 60 ảnh chiếu calibration + crop LiDAR và số đo starter; Codex hỗ trợ P1. Chưa xác nhận từng annotation trong giao diện CVAT."
+  "qc_method": "60 box seed 04; ảnh camera chiếu calibration + crop LiDAR + đo starter, QC ngoại tuyến có ghi rõ; chưa mở đủ annotation 3D trong CVAT."
 }

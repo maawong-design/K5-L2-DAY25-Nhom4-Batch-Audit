@@ -1,16 +1,18 @@
-# Quyết định cho 6 lô · Nhóm 04
+# Quyết định ban đầu · Nhóm 04 · Day 25
 
-Seed QC: `random.seed("04")` · 60 mẫu (lo1 11, lo2 9, lo3 12, lo4 8, lo5 12, lo6 8) · QC ngoại tuyến bằng ảnh camera chiếu từ calibration + crop point cloud; đối chiếu metric của `src/batch_checks.py`. Reviewer P1 (Codex hỗ trợ). Chưa mở trực tiếp 60 annotation trong giao diện CVAT; các ca mơ hồ được giữ thận trọng.
+QC seed `04` (`random.seed("04")`): 60 box (lo1 10, lo2 9, lo3 12, lo4 8, lo5 12, lo6 9). Reviewer ghi trong `qc.csv` là P1 (Codex hỗ trợ). Đánh giá dùng ảnh camera chiếu theo calibration, crop LiDAR và số đo starter; đây là kiểm tra ngoại tuyến, không phải xác nhận mở đủ 60 annotation 3D trong giao diện CVAT.
 
-| Lô | Quyết định | Lỗi cả lô sau sửa | Lỗi `chinh` trong mẫu | Lỗi `nang` | Nguyên nhân gốc | Số liệu và lý do |
-|---|---|---|---:|---:|---|---|
-| lo1 | Release | L-Z; L-YAW; L-XY | 3 | 3 | model | E2 6/11 mẫu; `batch_report_sau_sua` còn L-Z. Lo6 cũng có đáy cao cùng kiểu, ghi nhận là lỗi model dùng chung theo luật README; đã xóa 2 Cyclist giả ở `lo1_fixed.json`. |
-| lo2 | Release | L-XY | 1 | 1 | — | QC 9 mẫu: 2 lỗi mức chính/nặng, 4 cờ E3 nhẹ và không lặp cùng chiều đủ mạnh; L-XY cũng xuất hiện rộng ở các lô khác, không dùng một mình để trả lô. |
-| lo3 | Release | L-Z; L-YAW; L-XY | 2 | 0 | — | QC 12 mẫu: E2 2/12, không lặp quá ngưỡng; trung vị Pedestrian theo mốc toàn tập lệch nhưng so với nền cục bộ tại mẫu không cho cùng kết luận. |
-| lo4 | Rework | L-Z; L-SIZE; L-YAW; L-XY | 2 | 6 | model | Cả 8/8 Car trong QC tiếp tục ngoài Bảng 4.3; 5/8 lỗi E3 mức chính/nặng. Bản thử +15% chưa được xác minh biên bằng ảnh nên giữ nguyên tệp gốc và trả về sửa. |
-| lo5 | Hold | L-SIZE; L-YAW; L-XY | 2 | 0 | model | L-SIZE tập trung Pedestrian (10 box đủ điều kiện trong batch); QC chỉ có 1 Pedestrian, chưa đủ xác minh lỗi class này. Giữ Hold để kiểm thêm thay vì kết luận theo mẫu lệch class. |
-| lo6 | Release | L-Z; L-SIZE; L-YAW; L-XY | 3 | 3 | model | E2 5/8 mẫu và batch còn L-Z; cùng kiểu lệch đáy đã thấy ở lo1, đồng thời L-SIZE Pedestrian xuất hiện ở lo5. Ghi nhận lỗi model dùng chung, không trả riêng lô. |
+| Lô | Quyết định | Batch sau sửa | QC lỗi nặng / chính | Căn cứ |
+|---|---|---|---:|---|
+| lo1 | Rework | L-Z, L-YAW, L-XY | 1 / 7 | QC thấy 6/10 box có dấu hiệu ghost E6; E2 lặp 5/10. Giữ hai Cyclist false positive P2 xác nhận đã xóa. Cần P4 mở lại các box E6 trước khi sửa hàng loạt. |
+| lo2 | Release | L-XY | 1 / 2 | QC có lỗi size và một box Cyclist nghi sai lớp; chưa lặp đủ để trả cả lô. L-XY là tín hiệu tâm điểm LiDAR, không tự chứng minh box sai. |
+| lo3 | Release | L-Z, L-YAW, L-XY | 0 / 4 | QC có E2 ở 2/12, không lặp quá ngưỡng; giữ hướng Cyclist gốc vì chưa xác minh đầu/đuôi. |
+| lo4 | Rework | L-Z, L-SIZE, L-YAW, L-XY | 4 / 4 | 8/8 Car mẫu ngoài Bảng 4.3, E3 là lỗi lặp cùng class; chưa dùng bản scale thử vì biên xe chưa xác minh. |
+| lo5 | Release | L-YAW, L-XY | 1 / 3 | L-SIZE không còn sau khi loại 7 Pedestrian false positive đã ghi log. QC có lỗi lẻ; giữ kết luận theo mẫu, chuyển các ca E6 sang ticket xác minh. |
+| lo6 | Rework | L-Z, L-SIZE, L-YAW, L-XY | 4 / 3 | E2 lặp 6/9 mẫu sau khi xóa 4 ghost P4; cần xác minh offset z trên nhiều class/frame trước khi phát hành. |
 
-Luật áp dụng: Hold khi cảnh báo chỉ dựa vào một nhóm nhỏ/thiếu bằng chứng; Rework khi một lỗi cùng class lặp lại rõ sau sửa; Release nếu lỗi còn lại là lỗi chung của model và đã được ghi trong báo cáo model, hoặc chỉ còn lỗi lẻ. Không dùng E7 một mình: tâm điểm LiDAR thường lệch do vật chỉ phản xạ một phần bề mặt.
+Quyết định áp dụng quy tắc rubric: lỗi lặp cùng loại vượt 30% mẫu dẫn tới Rework; lỗi rải rác hoặc chỉ số batch chưa được ảnh xác nhận không tự động trả cả lô. T1 vẫn thiếu CSV v1 và job do Coach chỉ định, vì vậy phép so sánh chính thức chưa thể kết luận. Không có phản hồi Coach/T8 trong repo; chưa tạo `verdict_revised.json`.
 
-Giới hạn: Ảnh chiếu/crop là QC ngoại tuyến, không thay thế thao tác mở box 3D và xác nhận lưu annotation trên CVAT. Trước khi khóa/nộp, P4 cần rà trực tiếp các mẫu, nhất là E2 ở lo1/lo6, E3 ở lo4 và nhóm Pedestrian lo5. Không có dữ liệu Coach công bố đáp án hoặc phản biện trong repo; chưa tạo `verdict_revised.json`.
+## Giới hạn QC
+
+QC này đủ 60 dòng, hash và ID khớp các file cuối tại thời điểm rút mẫu. Ảnh chiếu camera/crop LiDAR giúp sàng lọc, nhưng không thay thế việc P4 mở box 3D trong CVAT. Các box E6/E4 nghi vấn được giữ trong file nếu chưa có thao tác audit/fix tương ứng. Trước khi xem đây là bản đã xác minh đầy đủ, P4 cần mở các ca E6 của lo1, E4 lo2/lo3, E6 lo5/lo6 trên CVAT. Mỗi thành viên vẫn cần xác nhận exit ticket trong báo cáo cá nhân.
