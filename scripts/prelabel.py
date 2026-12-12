@@ -202,9 +202,13 @@ def push_into(task, boxes, *, task_name=None):
 def cvat_client(args):
     from cvat_sdk import make_client
 
-    secret = os.environ.get("CVAT_PASSWORD") or getpass.getpass("Mật khẩu CVAT: ")
+    access_token = os.environ.get("CVAT_PAT") or os.environ.get("CVAT_ACCESS_TOKEN")
+    if access_token:
+        return make_client(args.host, access_token=access_token)
+    if not args.user:
+        raise ValueError("Pass --user or set CVAT_PAT/CVAT_ACCESS_TOKEN")
+    secret = os.environ.get("CVAT_PASSWORD") or getpass.getpass("CVAT password: ")
     return make_client(args.host, credentials=(args.user, secret))
-
 
 def cmd_push(args):
     boxes = push_boxes(args.prelabel)  # fail on a bad file before asking for the password
@@ -224,7 +228,9 @@ def cmd_create(args):
         for need in ("cvat.zip", "prelabel.json"):
             if not (lot / need).is_file():
                 raise ValueError(f"Thiếu {lot / need}. Mở gói trước: python -m labkit.vault unlock d25-lots.enc --out {args.data}")
-        lots[name] = (lot / "cvat.zip", push_boxes(lot / "prelabel.json"))
+        fixed_path = args.fixed_dir / f"lo{n}_fixed.json" if args.fixed_dir else None
+        source = fixed_path if fixed_path and fixed_path.is_file() else lot / "prelabel.json"
+        lots[name] = (lot / "cvat.zip", push_boxes(source))
     with cvat_client(args) as client:
         existing = {name: [] for name in lots}
         for task in client.tasks.list():
@@ -289,15 +295,16 @@ def main():
     b = sub.add_parser("push", help="đẩy prelabel.json (hoặc snapshot CSV) vào task CVAT trống")
     b.add_argument("prelabel", type=Path, help="prelabel.json của lô hoặc snapshot CSV")
     b.add_argument("--host", required=True)
-    b.add_argument("--user", required=True)
+    b.add_argument("--user", help="CVAT account; optional when using a PAT")
     b.add_argument("--task", type=int, required=True)
     b.set_defaults(run=cmd_push)
     t = sub.add_parser("create", help="tạo task CVAT D25-<NHOM>-lo<n> từ gói lô chung và đẩy pre-label")
     t.add_argument("--group", required=True, help="mã nhóm, ví dụ N07")
     t.add_argument("--lot", type=int, action="append", choices=range(1, 7), help="chỉ tạo lô này (lặp được); mặc định cả 6")
     t.add_argument("--data", type=Path, default=Path("data"))
+    t.add_argument("--fixed-dir", type=Path, help="dùng lo<n>_fixed.json cho lô đã sửa")
     t.add_argument("--host", required=True)
-    t.add_argument("--user", required=True)
+    t.add_argument("--user", help="CVAT account; optional when using a PAT")
     t.set_defaults(run=cmd_create)
     c = sub.add_parser("cost", help="so pre-label với snapshot cuối để đo công sửa")
     c.add_argument("prelabel", type=Path)

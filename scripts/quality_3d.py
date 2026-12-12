@@ -265,8 +265,15 @@ def frame_step(frame_filter):
 def cmd_fetch_job(args):
     from cvat_sdk import make_client
 
-    secret = os.environ.get("CVAT_PASSWORD") or getpass.getpass("Mật khẩu CVAT: ")
-    with make_client(args.host, credentials=(args.user, secret)) as client:
+    access_token = os.environ.get("CVAT_PAT") or os.environ.get("CVAT_ACCESS_TOKEN")
+    if access_token:
+        client_context = make_client(args.host, access_token=access_token)
+    else:
+        if not args.user:
+            raise ValueError("Pass --user or set CVAT_PAT/CVAT_ACCESS_TOKEN")
+        secret = os.environ.get("CVAT_PASSWORD") or getpass.getpass("CVAT password: ")
+        client_context = make_client(args.host, credentials=(args.user, secret))
+    with client_context as client:
         job = client.jobs.retrieve(args.job)
         task = client.tasks.retrieve(job.task_id)
         meta = task.get_meta()
@@ -369,7 +376,7 @@ def main():
     c.set_defaults(run=cmd_compare)
     f = sub.add_parser("fetch-job", help="xuất 1 job CVAT (kể cả GT job) ra snapshot CSV")
     f.add_argument("--host", required=True)
-    f.add_argument("--user", required=True)
+    f.add_argument("--user", help="CVAT account; optional when using a PAT")
     f.add_argument("--job", type=int, required=True)
     f.add_argument("--out", type=Path, required=True)
     f.add_argument("--from-lot", type=Path, help="JSON gốc để kiểm danh sách frame của job")

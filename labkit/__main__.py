@@ -26,7 +26,7 @@ PROTECTED = re.compile(
     re.IGNORECASE,
 )
 PUBLIC_ARTIFACT = re.compile(
-    r"ket-qua/(?:audit_log\.csv|fix_log\.csv|qc\.csv|flags\.csv|batch_report(?:_sau_sua)?\.json|"
+    r"ket-qua/(?:audit_log\.csv|fix_log\.csv|qc\.csv|flags\.csv|day24_frame_sample\.csv|batch_report(?:_sau_sua)?\.json|"
     r"diagnosis\.json|lo[1-6]_fixed\.json|present\.pdf|verdict_revised\.json)|templates/[^/]+\.(?:csv|json)"
 )
 CHECKPOINTS = {

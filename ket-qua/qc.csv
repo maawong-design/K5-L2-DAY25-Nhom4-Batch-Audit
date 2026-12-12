@@ -1,61 +1,61 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p2,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f29,p9,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f29,p31,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f29,p37,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s01f59,p32,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f21,p7,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f49,p2,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s03f49,p12,Pedestrian,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s04f15,p6,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p4,Cyclist,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo1,s05f39,p41,Car,47a90499516b967dd838e821dadf8454bf27f5a3c487297a8589b0e00b5cddec,,,,
-lo2,s01f05,p9,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s01f05,p15,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s01f05,p22,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s01f44,p21,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s05f28,p3,Cyclist,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s05f28,p4,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s05f28,p5,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s05f28,p9,Bus,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo2,s05f28,p30,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,,,,
-lo3,s01f33,p13,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f14,p16,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p22,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p30,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s03f45,p32,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s04f59,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f12,p21,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f12,p26,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p10,Pedestrian,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p21,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo3,s05f24,p26,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,,,,
-lo4,s02f06,p17,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s02f27,p19,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s02f27,p23,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s03f52,p4,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s03f52,p41,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s04f07,p15,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s04f07,p19,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo4,s04f27,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,,,,
-lo5,s01f18,p29,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p4,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s01f40,p36,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p4,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p10,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p13,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s04f58,p15,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo5,s05f19,p33,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,,,,
-lo6,s01f43,p1,Pedestrian,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s01f56,p17,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s02f34,p3,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s02f34,p23,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s03f57,p27,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s04f47,p6,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s05f41,p2,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
-lo6,s05f41,p17,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,,,,
+lo1,s01f29,p2,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo1,s01f29,p9,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo1,s01f29,p31,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo1,s01f29,p37,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.49 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo1,s01f59,p32,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.61 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo1,s03f21,p7,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo1,s03f49,p3,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.51 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo1,s03f49,p13,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo1,s04f15,p8,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.43 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo1,s05f39,p6,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.70 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo1,s05f39,p43,Pedestrian,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.84 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo2,s01f05,p9,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo2,s01f05,p15,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 3.81/1.69/1.58 m outside Table 4.3 by 0.4%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo2,s01f05,p22,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 4.31/2.15/1.93 m outside Table 4.3 by 2.4%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo2,s01f44,p21,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,chinh,Offline QC supported by Codex for P1: dimensions 5.86/2.00/1.76 m outside Table 4.3 by 10.5%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo2,s05f28,p3,Cyclist,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo2,s05f28,p5,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 4.50/2.20/1.66 m outside Table 4.3 by 4.6%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo2,s05f28,p8,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo2,s05f28,p9,Bus,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,nang,Offline QC supported by Codex for P1: dimensions 6.35/2.93/3.03 m outside Table 4.3 by 36.5%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo2,s05f28,p30,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 4.26/1.69/1.36 m outside Table 4.3 by 3.0%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo3,s01f33,p15,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.46 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo3,s03f14,p16,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 3.73/1.81/1.57 m outside Table 4.3 by 1.8%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo3,s03f45,p22,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.35 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo3,s03f45,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s03f45,p30,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s03f45,p34,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s04f59,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s05f12,p23,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s05f12,p28,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s05f24,p10,Pedestrian,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo3,s05f24,p21,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 3.69/1.68/1.50 m outside Table 4.3 by 3.0%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo3,s05f24,p26,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo4,s02f06,p17,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,chinh,"Offline QC supported by Codex for P1: Car size 3.87/1.55/1.28 m, outside Table 4.3 by 8.6%. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s02f27,p19,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 3.04/1.42/1.21 m, outside Table 4.3 by 19.9%. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s02f27,p23,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 3.25/1.41/1.18 m, outside Table 4.3 by 17.3%; E2 ground gap -0.31 m. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s03f52,p4,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 3.18/1.43/1.28 m, outside Table 4.3 by 16.3%; E2 ground gap +0.80 m. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s03f52,p41,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 3.63/1.40/1.24 m, outside Table 4.3 by 17.5%. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s04f07,p15,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 3.44/1.38/1.27 m, outside Table 4.3 by 18.9%. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s04f07,p19,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,nang,"Offline QC supported by Codex for P1: Car size 2.86/1.38/1.33 m, outside Table 4.3 by 24.6%; E2 ground gap +0.43 m. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo4,s04f27,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1,E3,chinh,"Offline QC supported by Codex for P1: Car size 3.66/1.48/1.23 m, outside Table 4.3 by 13.2%. Camera projection and LiDAR are screening evidence; confirm in CVAT 3D before final lock."
+lo5,s01f18,p31,Pedestrian,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s01f40,p2,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s01f40,p4,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by -0.58 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo5,s01f40,p5,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s01f40,p8,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s01f40,p36,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 3.74/1.64/1.47 m outside Table 4.3 by 3.3%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo5,s04f13,p6,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E3,nhe,Offline QC supported by Codex for P1: dimensions 4.00/1.67/1.49 m outside Table 4.3 by 1.8%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,E3,chinh,Offline QC supported by Codex for P1: dimensions 4.00/1.61/1.47 m outside Table 4.3 by 5.3%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo5,s04f58,p10,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s04f58,p13,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s04f58,p15,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo5,s05f19,p33,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo6,s01f43,p1,Pedestrian,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.87 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo6,s01f56,p17,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.70 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo6,s02f34,p3,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.
+lo6,s02f34,p23,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E2,nang,Offline QC supported by Codex for P1: box base differs from local ground by +0.75 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo6,s03f57,p27,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E3,chinh,Offline QC supported by Codex for P1: dimensions 3.54/1.57/1.40 m outside Table 4.3 by 7.6%. Camera projection and LiDAR used for screening; confirm in CVAT 3D before final lock.
+lo6,s04f47,p6,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.56 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo6,s05f41,p2,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,E2,chinh,Offline QC supported by Codex for P1: box base differs from local ground by +0.59 m. Compared camera projection and LiDAR. E7 alone is not treated as an error; confirm ambiguous cases in CVAT 3D.
+lo6,s05f41,p17,Car,67ec6f74e9f89486e64f2f0f16c89329b4f74e38d300aa2383408358f86bf59d,P1,OK,,Offline QC supported by Codex for P1: no E2/E3 from measured LiDAR geometry. E7 alone is not used as an error under audit_plan. Camera projection and LiDAR crop reviewed; ambiguous cases need CVAT 3D confirmation.

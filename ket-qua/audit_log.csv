@@ -21,5 +21,7 @@ lo2,s01f44,p27,Car,verify,P3,N,E7,,box,N,"E7 trên bản gốc, 5 điểm ở 38
 lo2,s05f28,p16,Car,verify,P3,N,E7,,box,N,"E7 trên bản gốc, 8 điểm ở 39.6 m, không có pp_id. P2 báo xóa box theo kiểm tra CVAT ở 2ea19e3. P3 đối chiếu đúng box gốc, chờ bản xuất để kiểm box đã bị xóa và tránh nhầm ID sau khi đánh số lại."
 lo1,s03f49,p18,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
 lo1,s03f21,p19,Cyclist,confirm,P2,Y,E6,chinh,box,N,"P2 xác nhận cuboid nằm trên cây, không phải vật thể Cyclist thật."
-lo2,s01f44,p27,Car,verify,P2,Y,E7,kiem_tra,box,Y,"P2 xác nhận là xe thật và đã chỉnh box hơi lệch trên CVAT; chưa có số đo trước/sau trong log."
+lo2,s01f44,p27,Car,verify,P2,Y,E7,kiem_tra,box,Y,P2 xác nhận là xe thật và đã chỉnh box hơi lệch trên CVAT; chưa có số đo trước/sau trong log.
 lo2,s05f28,p16,Car,verify,P2,Y,E6,kiem_tra,box,Y,"P2 xác nhận rất ít điểm LiDAR, không thấy trên ảnh 2D và đã xóa box trên CVAT."
+lo1,s03f49,p18,Cyclist,confirm,Codex,N,E6,chinh,box,Y,P2 confirmed this cuboid was on a tree (e21063e); removed from final lo1_fixed.json and checked absent in CVAT export.
+lo1,s03f21,p19,Cyclist,confirm,Codex,N,E6,chinh,box,Y,P2 confirmed this cuboid was on a tree (e21063e); removed from final lo1_fixed.json and checked absent in CVAT export.
