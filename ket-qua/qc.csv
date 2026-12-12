@@ -1,19 +1,19 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
 lo1,s01f29,p2,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
-lo1,s01f29,p9,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Cyclist trùng thân cây, không thấy Cyclist trong box"
-lo1,s01f29,p31,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Cyclist rơi vào bụi cây, không thấy Cyclist trong box"
-lo1,s01f59,p32,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Cyclist trùng thân cây, không thấy Cyclist trong box"
+lo1,s01f29,p9,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box nằm ở bụi cây cạnh thân cây sơn trắng, không có Cyclist"
+lo1,s01f29,p31,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box ở thân cây và hàng rào cây, không có Cyclist"
+lo1,s01f59,p32,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box trùm thân cây và bụi, không có Cyclist"
 lo1,s03f21,p7,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
-lo1,s03f49,p3,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Cyclist ở bồn cây, không thấy Cyclist trong box"
-lo1,s03f49,p13,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Car kéo dài qua dải cây, không nhận diện xe trong box"
+lo1,s03f49,p3,Cyclist,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box ở bồn cây sau lan can, không có Cyclist"
+lo1,s03f49,p13,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,OK,,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6 → OK: 10 điểm LiDAR thành vệt mái xe ở 32.3 m, phía sau xe gần che khuất; đáy chạm nền (gap 0.0 m), kích thước 3.87/1.71/1.52 m. Xe thật bị che, không phải E6"
 lo1,s04f15,p8,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ +0.425 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo1,s05f39,p6,Car,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E2,nang,"đáy so với ground cục bộ +0.695 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
-lo1,s05f39,p43,Pedestrian,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P1 (Codex hỗ trợ),E6,chinh,"camera chiếu: box Pedestrian trùng biển/cây, không thấy người trong box"
+lo1,s05f39,p43,Pedestrian,ea857448836212336f8fd91236370e764e430dcd4af74ddd638e8e3a92c23da5,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: 2 điểm trên cột đèn, đáy cách nền +0.84 m, không có người"
 lo2,s01f05,p9,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo2,s01f05,p15,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 0.4%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo2,s01f05,p22,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 2.4%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo2,s01f44,p21,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E3,chinh,"ngoài Bảng 4.3; sai lệch lớn nhất 10.5%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
-lo2,s05f28,p3,Cyclist,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E4,chinh,camera chiếu: box Cyclist phủ xe con; cần xác minh nhãn lớp trong CVAT
+lo2,s05f28,p3,Cyclist,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P4,E4,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E4: kích thước 3.11/1.37/1.43 m, 59 điểm trên mái xe con màu tối sau tủ điện: xe con gán nhầm Cyclist"
 lo2,s05f28,p5,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 4.6%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo2,s05f28,p8,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo2,s05f28,p9,Bus,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf20f,P1 (Codex hỗ trợ),E3,nang,"ngoài Bảng 4.3; sai lệch lớn nhất 36.5%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
@@ -21,8 +21,8 @@ lo2,s05f28,p30,Car,957e8ac977c92dc243dae4e162e38582633caf81a102f8f795e2a07e09ebf
 lo3,s01f33,p15,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ +0.456 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo3,s03f14,p16,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 1.8%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo3,s03f45,p22,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ +0.346 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
-lo3,s03f45,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),E6,chinh,camera chiếu: box Car nằm trên dải cây/bụi; không thấy xe trong box
-lo3,s03f45,p30,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),E4,chinh,camera chiếu: box Cyclist phủ đầu xe con; cần xác minh nhãn lớp trong CVAT
+lo3,s03f45,p24,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box ở hàng rào cây, không có xe"
+lo3,s03f45,p30,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E4 → E6: 64 điểm là khối tán cây sau hàng rào, không phủ xe con; không có Cyclist. Đổi E4 → E6"
 lo3,s03f45,p34,Cyclist,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo3,s04f59,p8,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo3,s05f12,p23,Car,5102216d5d23b1096c1a4f179e0ddb58ac0099450f2f0d5f3b1a5861e8867a18,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
@@ -39,11 +39,11 @@ lo4,s04f07,p15,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f
 lo4,s04f07,p19,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ +0.427 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo4,s04f27,p10,Car,6b63f7498ed8122f182132ed554af538b7c8a3f1dc99be6a6497a6565e58f0e1,P1 (Codex hỗ trợ),E3,chinh,"ngoài Bảng 4.3; sai lệch lớn nhất 13.2%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo5,s01f40,p1,Cyclist,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
-lo5,s01f40,p3,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),E6,chinh,camera chiếu: box Car rơi vào bụi cây/xe đạp; không thấy xe con riêng trong box
+lo5,s01f40,p3,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P4,E7,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6 → E7: 12 điểm ở mép xe thật phía sau, box lệch sang làn bên cạnh; có vật thật nên là lệch tâm, không phải E6"
 lo5,s01f40,p5,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo5,s01f40,p6,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo5,s01f40,p9,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ -0.414 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
-lo5,s01f40,p23,Pedestrian,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),E6,chinh,camera chiếu: box Pedestrian phủ thân cây/bụi; người gần đó nằm ngoài box
+lo5,s01f40,p23,Pedestrian,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P4,E6,chinh,P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box trùm xe đạp công cộng đang đỗ cạnh thân cây; người đứng ngoài box
 lo5,s01f40,p37,Cyclist,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),E2,nang,"đáy so với ground cục bộ +0.717 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo5,s04f13,p11,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 2.3%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo5,s04f13,p25,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
@@ -52,7 +52,7 @@ lo5,s04f58,p18,Car,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778
 lo5,s04f58,p20,Cyclist,bb6250d72e6be012654dc39e083b07dff53cd5d91bb601c9bd6f99bab2778076,P1 (Codex hỗ trợ),OK,,"khớp mục tiêu trên ảnh chiếu camera; đối chiếu crop LiDAR, QC ngoại tuyến"
 lo6,s01f43,p1,Pedestrian,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E2,nang,"đáy so với ground cục bộ +0.873 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo6,s01f43,p9,Car,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E2,nang,"đáy so với ground cục bộ +0.812 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
-lo6,s02f34,p4,Cyclist,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E6,chinh,camera chiếu: không thấy Cyclist trong box ở vùng cây
+lo6,s02f34,p4,Cyclist,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P4,E6,chinh,"P4 xem lại (ảnh camera chiếu + điểm LiDAR trong box); P1 trước đó ghi E6: box ở vùng cây tối, không có Cyclist"
 lo6,s02f34,p24,Car,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E3,nhe,"ngoài Bảng 4.3; sai lệch lớn nhất 0.1%; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo6,s03f57,p29,Car,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E2,nang,"đáy so với ground cục bộ +0.628 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
 lo6,s04f47,p5,Car,d92c23a19660f03a67436918f626465ff776d48ca9ec8f3bcbbf88266aa66d9f,P1 (Codex hỗ trợ),E2,chinh,"đáy so với ground cục bộ +0.490 m; ảnh chiếu camera + crop LiDAR, QC ngoại tuyến"
