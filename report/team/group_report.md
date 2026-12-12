@@ -1,33 +1,26 @@
 # Báo cáo nhóm · Day 25 · Nhóm 04 · L2
 
-## Kết quả
+## Kết quả hiện tại
 
-Nhóm đã chạy bộ kiểm tra trên 6 lô, sửa và xuất lại lo1/lo2, rồi lấy mẫu QC seed `04` đủ 60 box (tối thiểu 8 mỗi lô). Dữ liệu dựa trên `batch_report.json`, `batch_report_sau_sua.json`, log audit/fix, snapshot CVAT, ảnh camera chiếu calibration và LiDAR.
+Nhóm đã chạy batch check trên sáu lô, lưu log T4, tạo 60 dòng QC seed `04`, cập nhật quyết định ban đầu và tạo slide PDF. QC được P1 (Codex hỗ trợ) làm ngoại tuyến bằng ảnh camera chiếu theo calibration, crop LiDAR và số đo starter; chưa mở đủ từng annotation 3D trong giao diện CVAT. Vì vậy đây là hồ sơ để Coach xem/chấm và chỉ ra các ca cần xác minh, chưa nên mô tả là đã được P4 kiểm duyệt CVAT đầy đủ.
 
-| Lô | QC | Kết luận |
-|---|---:|---|
-| lo1 | 11 | Release; L-Z lặp cùng kiểu ở lo6, theo dõi như lỗi model chung. Đã xóa 2 Cyclist giả được P2 xác nhận trên cây. |
-| lo2 | 9 | Release; lỗi kích thước lẻ, chưa đủ chứng cứ cho lỗi lô; L-XY cần thận trọng vì E7 dễ báo nhầm. |
-| lo3 | 12 | Release; giữ hướng Cyclist gốc vì so với Car gần không xác nhận hướng đầu/đuôi. |
-| lo4 | 8 | Rework; Car bị thiếu kích thước ở cả 8 mẫu. Bản thử +15% chưa đủ bằng chứng để dùng làm bản cuối. |
-| lo5 | 12 | Hold; cảnh báo size tập trung Pedestrian nhưng mẫu chỉ có 1 Pedestrian. |
-| lo6 | 8 | Release; lỗi base cao tương tự lo1 và có size Pedestrian tương tự lo5, ghi nhận lỗi model chung. |
+| Lô | Số mẫu | nặng / chính | Quyết định |
+|---|---:|---:|---|
+| lo1 | 10 | 1 / 7 | Rework; E6 6/10 và E2 5/10, cần mở CVAT xác minh |
+| lo2 | 9 | 1 / 2 | Release; lỗi size/sai lớp rải rác |
+| lo3 | 12 | 0 / 4 | Release; E2 2/12, giữ yaw gốc |
+| lo4 | 8 | 4 / 4 | Rework; Car E3 lặp 8/8 |
+| lo5 | 12 | 1 / 3 | Release; đã xóa 7 Pedestrian false positive có log, L-SIZE không còn |
+| lo6 | 9 | 4 / 3 | Rework; E2 6/9 sau khi xóa 4 ghost P4 |
 
-## Quy trình và bằng chứng
+## T1 và quy trình
 
-- T1 chạy PointPillars trên `s01f44`: 43 box được ghép với pre-label lịch sử; snapshot Day 24 vòng 1 cho phép đo 42 giữ, 1 sửa, 0 xóa, 1 thêm, công sửa 1,5 so với 44 đơn vị vẽ mới. Đây là đối chiếu lịch sử dự thảo; phép so chính thức với CSV v1/job T1 Coach chỉ định vẫn thiếu đầu vào.
-- Kế hoạch T2 dùng ngưỡng đã đăng ký trước: median base ±0,25 m, E2 ±0,30 m, E3 theo Bảng 4.3, E7 >0,30 m và H4 so yaw Cyclist/Car gần. E7 được xem là tín hiệu chọn box, không phải xác nhận lỗi.
-- T4 xóa `s03f49:p18` và `s03f21:p19` khỏi lo1; cập nhật `lo2_fixed.json` theo snapshot P2. CVAT local có 6 task `D25-04-lo1` … `D25-04-lo6`; task lo1/lo2 nạp bản fixed. Export qua API có số box và hình học khớp JSON nguồn.
-- Nhật ký ghi 4 lượt mở trong ngân sách 40; sửa/verify T4 và QC T6 không cộng lẫn nhau. Fix log giữ riêng hai lần sửa lo1 và lịch sử thận trọng của lo3/lo4.
-- QC được tổng hợp trong `ket-qua/qc.csv`; các cờ E2/E3 dựa trên LiDAR và Bảng 4.3. Camera được chiếu từ calibration bằng script cục bộ. Đây là QC hỗ trợ ngoại tuyến, chưa thay cho việc P4 mở trực tiếp mọi annotation 3D trong giao diện CVAT.
+T1 chạy PointPillars trên `s01f44`: 43 box ghép với pre-label lịch sử; snapshot Day 24 vòng 1 cho phép đo 42 giữ, 1 sửa, 0 xóa, 1 thêm, chi phí 1,5 so với 44 đơn vị vẽ mới. Đây là so sánh lịch sử dự thảo; CSV v1 và job T1 do Coach chỉ định vẫn chưa có trong repo, nên so sánh chính thức đang chờ đầu vào.
 
-## Bài học và việc cần chốt
+T4 ghi lại các thao tác P2/P4/P1 trong `audit_log.csv` và `fix_log.csv`; `lo1_fixed.json`, `lo2_fixed.json`, `lo5_fixed.json`, `lo6_fixed.json` là các file fixed đã dùng để chạy lại batch và rút QC. `lo3` và `lo4` giữ pre-label gốc; các bản thử xoay/scale chưa đủ bằng chứng để thay file cuối.
 
-Nhóm ban đầu dễ đọc cờ E7 như lỗi định vị; so ảnh và LiDAR cho thấy nhiều box chỉ chứa một mặt xe nên trọng tâm điểm lệch. Ngược lại, kích thước Car lo4 thiếu nhất quán ở toàn bộ mẫu nên không thể bỏ qua theo vài box đẹp. Lỗi độ cao lo1/lo6 và size Pedestrian lo5/lo6 có dấu hiệu chung giữa lô, cần ghi ticket model thay vì đổ riêng cho một lô.
+QC phản ánh lỗi box còn sót trong mẫu, không tự sửa các ca đó. Các lỗi cùng loại lặp lại ở lo1/lo4/lo6 dẫn đến Rework; lỗi rải rác giữ Release kèm ticket. E7 chỉ là tín hiệu vì LiDAR có thể chỉ thấy một mặt xe. Không có phản hồi Coach/T8 trong repo nên chưa tạo `verdict_revised.json`.
 
-`decision.md` và `diagnosis.json` là quyết định ban đầu từ bằng chứng trong repo. Không có biên bản đáp án Coach hoặc phản biện T8, vì vậy chưa bịa verdict sửa. Trước khi tag `lock-d25`/`submit-d25`, P4 cần mở CVAT xác minh các mẫu, P1 cần chốt lại Hold lo5 sau khi bổ sung mẫu Pedestrian, và nhóm cần điền phần tự phản tư cá nhân.
+## Trạng thái nộp
 
-## Tệp liên quan
-
-- [Kế hoạch audit](../../ket-qua/audit_plan.md), [QC](../../ket-qua/qc.csv), [quyết định](../../ket-qua/decision.md), [chẩn đoán](../../ket-qua/diagnosis.json)
-- [Báo cáo batch sau sửa](../../ket-qua/batch_report_sau_sua.json), [audit log](../../ket-qua/audit_log.csv), [fix log](../../ket-qua/fix_log.csv)
+Hồ sơ đã có các tệp cấu trúc chính và báo cáo cá nhân theo TEAM.md. Trước khi mô tả bài là đã kiểm duyệt đầy đủ, P4 cần mở các box E6 lo1, E4 lo2/lo3 và E6 lo5/lo6 trong CVAT, xác nhận nhãn/đối tượng và cập nhật log nếu có sửa. Từng thành viên cũng cần xác nhận exit ticket của mình. LMS không kết nối trong phiên này; Coach cần nhận URL fork do thành viên nộp trên LMS.
